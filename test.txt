@@ -1,0 +1,30 @@
+[recipient_missing]
+Bank confirms debit yet the recipient sees nothing
+QR scan kiya paise kate par vendor ko nahi mile
+रकम कट चुकी है लेकिन जिसे भेजी उसे नहीं मिली
+mere se paise cut hue bhai ke account me nhi aye
+[duplicate]
+Got billed twice for a single coffee
+1 recharge ke 2 baar paise kat gye
+एक सामान के लिए दो बार खाते से रकम कटी
+double charge on my metro pass
+[refund]
+Still waiting for my money back after cancelling the booking
+return pickup ho gaya refund kidhar hai
+टिकट रद्द करने के बाद भी पैसे वापस नहीं मिले
+reversal ka wait karte karte hafta ho gaya
+[unauthorized]
+I don't recognize the person who used my card
+maine koi shopping nahi ki fir bhi debit ka msg aaya
+मैंने कुछ नहीं खरीदा फिर भी कार्ड से भुगतान हुआ
+ye txn mera nahi hai please check
+[access]
+Locked out after three PIN attempts
+sign in ka code nhi mil rha
+लॉगिन के समय ओटीपी नहीं आ रहा
+password reset link isn't working
+[review]
+How do I request a cheque book
+bhai ek dikkat aa gayi
+मुझे बैंक से बात करनी है
+can I get a higher spending limit
