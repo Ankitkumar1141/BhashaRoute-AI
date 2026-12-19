@@ -1,0 +1,78 @@
+[recipient_missing]
+Money left my account but the shopkeeper never got it
+UPI debit successful but beneficiary has no credit
+Payment is complete on my side only
+Recipient says the transfer hasn't arrived
+paise kat gaye par saamne wale ko nahi mile
+mera paisa debit hua receiver ka balance same hai
+UPI success hai lekin dukaan wale ko mila hi nahi
+account se amount gaya dost ko nahi pahuncha
+पैसे कट गए पर दुकानदार को नहीं मिले
+खाते से रकम निकली पर दूसरे खाते में नहीं पहुँची
+भुगतान सफल दिखता है लेकिन सामने वाले को पैसा नहीं मिला
+मेरे दोस्त के खाते में पैसे नहीं आए मेरे से कट गए
+[duplicate]
+I was charged twice for one purchase
+Same payment appears twice on my statement
+Only one order but two debits
+My subscription was deducted twice
+ek hi bill ka paisa do baar kata
+double debit hua hai ek order pe
+same transaction repeat ho gaya do bar
+ek payment ke liye twice charge kiya
+एक ही बिल के पैसे दो बार कटे
+एक टिकट के लिए दो भुगतान हो गए
+खाते में एक ही लेनदेन दो बार दिख रहा है
+एक बार खरीदा था रकम दुबारा कट गई
+[refund]
+Cancelled my order but the refund is missing
+Merchant initiated my refund last week where is it
+I returned the item and still have no money back
+Failed transfer reversal hasn't arrived
+order cancel kiya paise wapas nahi aaye
+refund initiate hua par credit abhi tak nahi
+failed payment ka reversal pending hai
+return kar diya paisa kab milega wapas
+ऑर्डर रद्द किया था पैसे वापस नहीं आए
+रिफंड भेजा गया लेकिन खाते में नहीं आया
+सामान लौटा दिया फिर भी रकम नहीं मिली
+असफल भुगतान का पैसा वापस कब आएगा
+[unauthorized]
+I did not authorize this debit
+Someone else paid using my card
+Unknown transaction in my account
+I never made this purchase
+ye payment maine nahi kiya
+mere card se kisi aur ne paise nikaale
+bina permission ke amount kat gaya
+unknown debit hai mera transaction nahi hai
+यह भुगतान मैंने नहीं किया
+मेरे कार्ड से किसी और ने खरीदारी की
+बिना मेरी अनुमति के पैसे निकाले गए
+खाते में अनजान लेनदेन दिख रहा है
+[access]
+Cannot sign into the app
+Login OTP never arrived
+My account is locked after entering the wrong PIN
+Forgot my password and cannot log in
+app mein login nahi ho raha
+OTP nahi aa raha sign in ka
+galat pin dala account lock ho gaya
+password bhool gaya reset kaise karu
+ऐप में लॉगिन नहीं हो रहा
+प्रवेश का ओटीपी नहीं आया
+गलत पिन से खाता बंद हो गया
+पासवर्ड भूल गया कैसे बदलूँ
+[review]
+Please call me back
+What is my balance
+My card expires soon
+There is an issue with my payment
+help chahiye
+mera address update karna hai
+payment mein problem hai
+statement kaise milega
+मुझे मदद चाहिए
+बैलेंस कितना है
+मेरा पता बदलना है
+पैसे की दिक्कत है
