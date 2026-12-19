@@ -1,0 +1,138 @@
+{
+  "local": {
+    "report": {
+      "access": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1-score": 0.9230769230769231,
+        "support": 6.0
+      },
+      "duplicate": {
+        "precision": 0.625,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.7142857142857143,
+        "support": 6.0
+      },
+      "recipient_missing": {
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.5,
+        "support": 6.0
+      },
+      "refund": {
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1-score": 0.75,
+        "support": 6.0
+      },
+      "review": {
+        "precision": 0.6666666666666666,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4444444444444444,
+        "support": 6.0
+      },
+      "unauthorized": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 6.0
+      },
+      "accuracy": 0.6666666666666666,
+      "macro avg": {
+        "precision": 0.7081349206349206,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6386345136345136,
+        "support": 36.0
+      },
+      "weighted avg": {
+        "precision": 0.7081349206349206,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6386345136345137,
+        "support": 36.0
+      }
+    },
+    "misses": [
+      1,
+      2,
+      3,
+      4,
+      9,
+      18,
+      21,
+      23,
+      30,
+      32,
+      34,
+      35
+    ]
+  },
+  "expanded": {
+    "report": {
+      "access": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1-score": 0.9230769230769231,
+        "support": 6.0
+      },
+      "duplicate": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8333333333333334,
+        "support": 6.0
+      },
+      "recipient_missing": {
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3333333333333333,
+        "support": 6.0
+      },
+      "refund": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 6.0
+      },
+      "review": {
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1-score": 0.6,
+        "support": 6.0
+      },
+      "unauthorized": {
+        "precision": 0.42857142857142855,
+        "recall": 0.5,
+        "f1-score": 0.46153846153846156,
+        "support": 6.0
+      },
+      "accuracy": 0.6111111111111112,
+      "macro avg": {
+        "precision": 0.617063492063492,
+        "recall": 0.6111111111111112,
+        "f1-score": 0.6085470085470086,
+        "support": 36.0
+      },
+      "weighted avg": {
+        "precision": 0.6170634920634921,
+        "recall": 0.6111111111111112,
+        "f1-score": 0.6085470085470086,
+        "support": 36.0
+      }
+    },
+    "misses": [
+      1,
+      2,
+      4,
+      5,
+      9,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      32,
+      34,
+      35
+    ]
+  }
+}
