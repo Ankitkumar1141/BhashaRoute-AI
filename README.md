@@ -2,7 +2,15 @@
 
 This prototype routes short support requests written in English, Roman Hinglish or Devanagari Hindi. It returns a queue label for a human reviewer. It cannot verify payments or authorize actions.
 
-## Try a fictional complaint
+## Trained Qwen3.5-2B adapter
+
+Adaption AutoScientist completed 23 of 23 supervised fine-tuning steps in one epoch. The adapted dataset contained 1,116 fictional complaints. Each original prompt was paired with its enhanced completion. Both additional data expansion settings were zero.
+
+The final logged training loss was **0.01467** and the final evaluation loss was **0.06049**. The lowest recorded evaluation loss was **0.02628** at step 11. These values measure token prediction loss. The classification scores below belong to the two local baselines. An independent comparison is needed to establish whether the adapter improves on the base model.
+
+Download the LoRA adapter from [Hugging Face](https://huggingface.co/Ankitkumar1141/adaption_payment_issue_classifier) or [Kaggle](https://www.kaggle.com/models/ankitkumar1141/bhasharoute-ai). The adapter needs compatible Qwen3.5-2B base weights. See the [model card](MODEL_CARD.md) for checkpoint details and limitations.
+
+## Try a fictional complaint with the offline baseline
 
 Run `python route.py` from the repository root. The bundled weights work offline with Python alone.
 
@@ -11,7 +19,7 @@ Synthetic message: same bill ka paisa do baar kata
 duplicate
 ~~~
 
-The [model card](MODEL_CARD.md) details both local classifiers. The seed model performed better on the harder evaluation set, so it remains the default. Use only fictional messages.
+The [model card](MODEL_CARD.md) also details both local classifiers. The seed model performed better on the harder evaluation set, so it remains the default. Use only fictional messages.
 
 | Label | Trigger |
 |---|---|
