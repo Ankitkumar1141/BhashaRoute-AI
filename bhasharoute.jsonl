@@ -1,0 +1,1116 @@
+{"prompt": "Just following up. I did not make either of the two payments for the cab ride What should I do?", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. recharge ke dono debit kisi aur ne kiye maine nahi Pls help.", "completion": "unauthorized"}
+{"prompt": "Zara dekho. bijli bill ki ek payment pe double debit kyu Ab kya karu?", "completion": "duplicate"}
+{"prompt": "Ek baat hai. web portal ki fees bata do Pls help.", "completion": "review"}
+{"prompt": "OTP nahi aa raha sign in ka", "completion": "access"}
+{"prompt": "paise kat gaye par saamne wale ko nahi mile", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। सफल लिखा है पर पैसे पाने वाले तक पैसा नहीं पहुँचा क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "I got a debit alert but the vendor sees no money", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। राशन का भुगतान विफल हुआ पैसा कब लौटेगा मदद करें।", "completion": "refund"}
+{"prompt": "Please check this. Someone used my wallet for my grocery order without asking Please help.", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। किसी और ने बिना पूछे बिजली के बिल के पैसे मेरे कार्ड से दिए मदद करें।", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। बिजली के बिल के दोनों भुगतान मेरी अनुमति के बिना हुए क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "प्रवेश का ओटीपी नहीं आया", "completion": "access"}
+{"prompt": "Ek baat hai. Maine grocery order ke liye kabhi haan nahi bola fir bhi paise kate Pls help.", "completion": "unauthorized"}
+{"prompt": "How do I view a statement in the web portal", "completion": "review"}
+{"prompt": "Please check this. They issued a refund for the electricity bill but it hasn't landed Please help.", "completion": "refund"}
+{"prompt": "बैंक की वेबसाइट की भाषा कैसे बदलूँ", "completion": "review"}
+{"prompt": "एक सवाल है। मेरा पैसा निकला पर पैसे पाने वाले के खाते में नहीं आया क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "Still waiting for a reversal after payment failed for the cab ride", "completion": "refund"}
+{"prompt": "एक सवाल है। राशन के लिए एक भुगतान किया फिर दो बार कटौती क्यों क्या करूँ?", "completion": "duplicate"}
+{"prompt": "Hello support team, could you please look into this for me? Login OTP never arrived", "completion": "access"}
+{"prompt": "Payment shows done, still nothing at the shop", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. Password badla fir bhi mobile banking me sign in nahi hota Pls help.", "completion": "access"}
+{"prompt": "Please check this. Can I change the display language in mobile banking Please help.", "completion": "review"}
+{"prompt": "Zara dekho. taxi ride ke liye ek payment pe do deduction hue Ab kya karu?", "completion": "duplicate"}
+{"prompt": "Zara dekho. grocery order ka refund process ho gaya lekin balance same hai Ab kya karu?", "completion": "refund"}
+{"prompt": "कृपया देखिए। पोर्टल में खाता विवरण कहाँ है मदद करें।", "completion": "review"}
+{"prompt": "Just following up. Someone used my wallet for my grocery order without asking What should I do?", "completion": "unauthorized"}
+{"prompt": "I have a question about fees in mobile banking", "completion": "review"}
+{"prompt": "payment app me statement kahan hai", "completion": "review"}
+{"prompt": "सदस्यता के दोनों भुगतान मेरी अनुमति के बिना हुए", "completion": "unauthorized"}
+{"prompt": "The login code for the payment app never comes", "completion": "access"}
+{"prompt": "कृपया देखिए। वॉलेट की भाषा कैसे बदलूँ मदद करें।", "completion": "review"}
+{"prompt": "Only one order but two debits", "completion": "duplicate"}
+{"prompt": "Hello support team, could you please look into this for me? Cannot sign into the app", "completion": "access"}
+{"prompt": "The same debit for the cab ride appeared twice", "completion": "duplicate"}
+{"prompt": "mere card se kisi aur ne paise nikaale", "completion": "unauthorized"}
+{"prompt": "मेरा पैसा निकला पर विक्रेता के खाते में नहीं आया", "completion": "recipient_missing"}
+{"prompt": "बिजली के बिल के लिए एक भुगतान किया फिर दो बार कटौती क्यों", "completion": "duplicate"}
+{"prompt": "Just following up. I have a question about fees in the wallet What should I do?", "completion": "review"}
+{"prompt": "Please check this. The login code for the bank website never comes Please help.", "completion": "access"}
+{"prompt": "कृपया देखिए। बैंक की वेबसाइट में लॉगिन बंद है मदद करें।", "completion": "access"}
+{"prompt": "taxi ride ki ek payment pe double debit kyu", "completion": "duplicate"}
+{"prompt": "Balance kam hua par paise lene wale ko credit nahi hua", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. grocery order ke dono debit kisi aur ne kiye maine nahi Pls help.", "completion": "unauthorized"}
+{"prompt": "web portal me statement kahan hai", "completion": "review"}
+{"prompt": "एक सवाल है। सदस्यता का भुगतान विफल हुआ पैसा कब लौटेगा क्या करूँ?", "completion": "refund"}
+{"prompt": "Please check this. I reset the password but the app still won't let me in Please help.", "completion": "access"}
+{"prompt": "एक सवाल है। पोर्टल में प्रवेश का कोड नहीं आता क्या करूँ?", "completion": "access"}
+{"prompt": "Ek baat hai. recharge ke liye ek payment pe do deduction hue Pls help.", "completion": "duplicate"}
+{"prompt": "Just following up. I did not make either of the two payments for my grocery order What should I do?", "completion": "unauthorized"}
+{"prompt": "Please check this. I did not make either of the two payments for a recharge Please help.", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। पोर्टल में खाता विवरण कहाँ है क्या करूँ?", "completion": "review"}
+{"prompt": "कृपया देखिए। सदस्यता के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे मदद करें।", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। मोबाइल बैंकिंग का शुल्क कितना है मदद करें।", "completion": "review"}
+{"prompt": "Please check this. I got a debit alert but the other side sees no money Please help.", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। राशन का पैसा दो बार कट गया क्या करूँ?", "completion": "duplicate"}
+{"prompt": "पैसे की दिक्कत है", "completion": "review"}
+{"prompt": "Zara dekho. ticket cancel hua par refund abhi tak nhi aaya Ab kya karu?", "completion": "refund"}
+{"prompt": "Ek baat hai. grocery order ki ek payment pe double debit kyu Pls help.", "completion": "duplicate"}
+{"prompt": "Just following up. Where is the refund for my grocery order after cancellation What should I do?", "completion": "refund"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. UPI success hai lekin dukaan wale ko mila hi nahi", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। सदस्यता के दोनों भुगतान मेरी अनुमति के बिना हुए मदद करें।", "completion": "unauthorized"}
+{"prompt": "Zara dekho. taxi ride ke dono debit kisi aur ne kiye maine nahi Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। भुगतान ऐप में लॉगिन बंद है मदद करें।", "completion": "access"}
+{"prompt": "एक सवाल है। टिकट के लिए एक भुगतान किया फिर दो बार कटौती क्यों क्या करूँ?", "completion": "duplicate"}
+{"prompt": "I did not authorize this debit", "completion": "unauthorized"}
+{"prompt": "Zara dekho. taxi ride ka payment fail hua reversal kab aayega Ab kya karu?", "completion": "refund"}
+{"prompt": "Hello support team, could you please look into this for me? UPI debit successful but beneficiary has no credit", "completion": "recipient_missing"}
+{"prompt": "Please check this. The login code for the wallet never comes Please help.", "completion": "access"}
+{"prompt": "Ek baat hai. subscription ka payment fail hua reversal kab aayega Pls help.", "completion": "refund"}
+{"prompt": "Zara dekho. Password badla fir bhi bank website me sign in nahi hota Ab kya karu?", "completion": "access"}
+{"prompt": "Just following up. Still waiting for a reversal after payment failed for the cab ride What should I do?", "completion": "refund"}
+{"prompt": "Please check this. They issued a refund for a recharge but it hasn't landed Please help.", "completion": "refund"}
+{"prompt": "I never approved the debit for my grocery order", "completion": "unauthorized"}
+{"prompt": "taxi ride ke dono debit kisi aur ne kiye maine nahi", "completion": "unauthorized"}
+{"prompt": "app mein login nahi ho raha", "completion": "access"}
+{"prompt": "कृपया देखिए। भुगतान ऐप का शुल्क कितना है मदद करें।", "completion": "review"}
+{"prompt": "Payment is complete on my side only", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। टैक्सी के दोनों भुगतान मेरी अनुमति के बिना हुए क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "web portal ka login block hai", "completion": "access"}
+{"prompt": "Ek baat hai. payment app ka login block hai Pls help.", "completion": "access"}
+{"prompt": "Ek baat hai. subscription ke liye ek payment pe do deduction hue Pls help.", "completion": "duplicate"}
+{"prompt": "My sign-in on the web portal is blocked", "completion": "access"}
+{"prompt": "Success dikha raha hai lekin vendor ke paas paisa nahi aaya", "completion": "recipient_missing"}
+{"prompt": "Just following up. Can I change the display language in the app What should I do?", "completion": "review"}
+{"prompt": "Zara dekho. wallet ka login block hai Ab kya karu?", "completion": "access"}
+{"prompt": "Zara dekho. recharge ka payment mera nahi hai Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. mobile banking pe login otp nhi milta Pls help.", "completion": "access"}
+{"prompt": "Ek baat hai. taxi ride ka refund process ho gaya lekin balance same hai Pls help.", "completion": "refund"}
+{"prompt": "The same debit for a recharge appeared twice", "completion": "duplicate"}
+{"prompt": "Just following up. I did not make either of the two payments for the ticket What should I do?", "completion": "unauthorized"}
+{"prompt": "Hello support team, could you please look into this for me? There is an issue with my payment", "completion": "review"}
+{"prompt": "Unknown transaction in my account", "completion": "unauthorized"}
+{"prompt": "Forgot my password and cannot log in", "completion": "access"}
+{"prompt": "return kar diya paisa kab milega wapas", "completion": "refund"}
+{"prompt": "wallet pe login otp nhi milta", "completion": "access"}
+{"prompt": "How do I view a statement in the bank website", "completion": "review"}
+{"prompt": "Zara dekho. bijli bill ka refund process ho gaya lekin balance same hai Ab kya karu?", "completion": "refund"}
+{"prompt": "कृपया देखिए। वॉलेट का शुल्क कितना है मदद करें।", "completion": "review"}
+{"prompt": "Please check this. Can I change the display language in the web portal Please help.", "completion": "review"}
+{"prompt": "Why did I get charged again for the electricity bill", "completion": "duplicate"}
+{"prompt": "ticket ke dono debit kisi aur ne kiye maine nahi", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। राशन का रिफंड अभी तक नहीं आया क्या करूँ?", "completion": "refund"}
+{"prompt": "bijli bill ka payment mera nahi hai", "completion": "unauthorized"}
+{"prompt": "Just following up. How do I view a statement in the app What should I do?", "completion": "review"}
+{"prompt": "The same debit for my grocery order appeared twice", "completion": "duplicate"}
+{"prompt": "बिजली के बिल का रिफंड अभी तक नहीं आया", "completion": "refund"}
+{"prompt": "Ek baat hai. ticket ke dono debit kisi aur ne kiye maine nahi Pls help.", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। टैक्सी के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे मदद करें।", "completion": "unauthorized"}
+{"prompt": "subscription ka refund process ho gaya lekin balance same hai", "completion": "refund"}
+{"prompt": "Ek baat hai. Success dikha raha hai lekin receiver ke paas paisa nahi aaya Pls help.", "completion": "recipient_missing"}
+{"prompt": "सदस्यता के लिए एक भुगतान किया फिर दो बार कटौती क्यों", "completion": "duplicate"}
+{"prompt": "बैंक की वेबसाइट में खाता विवरण कहाँ है", "completion": "review"}
+{"prompt": "Zara dekho. app pe login otp nhi milta Ab kya karu?", "completion": "access"}
+{"prompt": "Zara dekho. web portal ki fees bata do Ab kya karu?", "completion": "review"}
+{"prompt": "Just following up. Can I change the display language in the web portal What should I do?", "completion": "review"}
+{"prompt": "Ek baat hai. app ka login block hai Pls help.", "completion": "access"}
+{"prompt": "कृपया देखिए। बिजली के बिल का रिफंड अभी तक नहीं आया मदद करें।", "completion": "refund"}
+{"prompt": "Please check this. I got a debit alert but the vendor sees no money Please help.", "completion": "recipient_missing"}
+{"prompt": "रकम कट गई पर सामने वाले को नहीं मिली", "completion": "recipient_missing"}
+{"prompt": "राशन के दोनों भुगतान मेरी अनुमति के बिना हुए", "completion": "unauthorized"}
+{"prompt": "Zara dekho. taxi ride ka refund process ho gaya lekin balance same hai Ab kya karu?", "completion": "refund"}
+{"prompt": "ek hi bill ka paisa do baar kata", "completion": "duplicate"}
+{"prompt": "एक सवाल है। मेरा पैसा निकला पर सामने वाले के खाते में नहीं आया क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. Balance kam hua par receiver ko credit nahi hua Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। भुगतान सफल दिखता है लेकिन सामने वाले को पैसा नहीं मिला", "completion": "recipient_missing"}
+{"prompt": "Just following up. Someone used my wallet for a recharge without asking What should I do?", "completion": "unauthorized"}
+{"prompt": "ऐप में खाता विवरण कहाँ है", "completion": "review"}
+{"prompt": "कृपया देखिए। रिचार्ज का रिफंड अभी तक नहीं आया मदद करें।", "completion": "refund"}
+{"prompt": "Zara dekho. mobile banking ki fees bata do Ab kya karu?", "completion": "review"}
+{"prompt": "कृपया देखिए। राशन की रकम दोबारा काट ली गई मदद करें।", "completion": "duplicate"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. ye payment maine nahi kiya", "completion": "unauthorized"}
+{"prompt": "subscription cancel hua par refund abhi tak nhi aaya", "completion": "refund"}
+{"prompt": "Please check this. My sign-in on the app is blocked Please help.", "completion": "access"}
+{"prompt": "Please check this. The login code for the web portal never comes Please help.", "completion": "access"}
+{"prompt": "Just following up. Why did I get charged again for the electricity bill What should I do?", "completion": "duplicate"}
+{"prompt": "app ki fees bata do", "completion": "review"}
+{"prompt": "ऐप की भाषा कैसे बदलूँ", "completion": "review"}
+{"prompt": "बैंक की वेबसाइट में प्रवेश का कोड नहीं आता", "completion": "access"}
+{"prompt": "Ek baat hai. taxi ride ke liye ek payment pe do deduction hue Pls help.", "completion": "duplicate"}
+{"prompt": "Just following up. I never approved the debit for a subscription What should I do?", "completion": "unauthorized"}
+{"prompt": "mera paisa debit hua receiver ka balance same hai", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. web portal ka language change kar sakte hain kya Ab kya karu?", "completion": "review"}
+{"prompt": "Zara dekho. Balance kam hua par vendor ko credit nahi hua Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "राशन का भुगतान विफल हुआ पैसा कब लौटेगा", "completion": "refund"}
+{"prompt": "taxi ride ka paisa do baar kat gya", "completion": "duplicate"}
+{"prompt": "Hello support team, could you please look into this for me? I was charged twice for one purchase", "completion": "duplicate"}
+{"prompt": "wallet ka language change kar sakte hain kya", "completion": "review"}
+{"prompt": "किसी और ने बिना पूछे बिजली के बिल के पैसे मेरे कार्ड से दिए", "completion": "unauthorized"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। बैलेंस कितना है", "completion": "review"}
+{"prompt": "Just following up. I have a question about fees in mobile banking What should I do?", "completion": "review"}
+{"prompt": "Mere paise gaye par merchant ko kuch nhi mila", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. bijli bill ka paisa do baar kat gya Pls help.", "completion": "duplicate"}
+{"prompt": "Please check this. Two deductions for the ticket even though I paid once Please help.", "completion": "duplicate"}
+{"prompt": "web portal ki fees bata do", "completion": "review"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. mere card se kisi aur ne paise nikaale", "completion": "unauthorized"}
+{"prompt": "मेरा पैसा निकला पर पैसे पाने वाले के खाते में नहीं आया", "completion": "recipient_missing"}
+{"prompt": "UPI success hai lekin dukaan wale ko mila hi nahi", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. taxi ride ke dono debit kisi aur ne kiye maine nahi Pls help.", "completion": "unauthorized"}
+{"prompt": "Two deductions for the cab ride even though I paid once", "completion": "duplicate"}
+{"prompt": "Just following up. They issued a refund for the ticket but it hasn't landed What should I do?", "completion": "refund"}
+{"prompt": "गलत पिन से खाता बंद हो गया", "completion": "access"}
+{"prompt": "I have a question about fees in the wallet", "completion": "review"}
+{"prompt": "order cancel kiya paise wapas nahi aaye", "completion": "refund"}
+{"prompt": "Please check this. Two deductions for a subscription even though I paid once Please help.", "completion": "duplicate"}
+{"prompt": "same transaction repeat ho gaya do bar", "completion": "duplicate"}
+{"prompt": "Please check this. How do I view a statement in the wallet Please help.", "completion": "review"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. double debit hua hai ek order pe", "completion": "duplicate"}
+{"prompt": "एक सवाल है। टैक्सी का रिफंड अभी तक नहीं आया क्या करूँ?", "completion": "refund"}
+{"prompt": "The money left my bank but never reached the merchant", "completion": "recipient_missing"}
+{"prompt": "recharge ke dono debit kisi aur ne kiye maine nahi", "completion": "unauthorized"}
+{"prompt": "पासवर्ड बदलकर भी पोर्टल में लॉगिन नहीं हो रहा", "completion": "access"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. payment mein problem hai", "completion": "review"}
+{"prompt": "Ek baat hai. bank website ka login block hai Pls help.", "completion": "access"}
+{"prompt": "Ek baat hai. bank website pe login otp nhi milta Pls help.", "completion": "access"}
+{"prompt": "Zara dekho. recharge ka paisa do baar kat gya Ab kya karu?", "completion": "duplicate"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। बिना मेरी अनुमति के पैसे निकाले गए", "completion": "unauthorized"}
+{"prompt": "Please check this. Still waiting for a reversal after payment failed for a recharge Please help.", "completion": "refund"}
+{"prompt": "एक सवाल है। बिजली के बिल के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले क्या करूँ?", "completion": "refund"}
+{"prompt": "रिचार्ज के दोनों भुगतान मेरी अनुमति के बिना हुए", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. bank website ki fees bata do Pls help.", "completion": "review"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. same transaction repeat ho gaya do bar", "completion": "duplicate"}
+{"prompt": "Please check this. I did not make either of the two payments for the ticket Please help.", "completion": "unauthorized"}
+{"prompt": "Zara dekho. app ki fees bata do Ab kya karu?", "completion": "review"}
+{"prompt": "Zara dekho. recharge ke dono debit kisi aur ne kiye maine nahi Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "Just following up. I never approved the debit for the ticket What should I do?", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. grocery order ka paisa do baar kat gya Pls help.", "completion": "duplicate"}
+{"prompt": "भुगतान ऐप की भाषा कैसे बदलूँ", "completion": "review"}
+{"prompt": "एक सवाल है। राशन का भुगतान विफल हुआ पैसा कब लौटेगा क्या करूँ?", "completion": "refund"}
+{"prompt": "खाते में एक ही लेनदेन दो बार दिख रहा है", "completion": "duplicate"}
+{"prompt": "Zara dekho. grocery order cancel hua par refund abhi tak nhi aaya Ab kya karu?", "completion": "refund"}
+{"prompt": "Success dikha raha hai lekin paise lene wale ke paas paisa nahi aaya", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. grocery order ka refund process ho gaya lekin balance same hai Pls help.", "completion": "refund"}
+{"prompt": "Please check this. I got a debit alert but the merchant sees no money Please help.", "completion": "recipient_missing"}
+{"prompt": "mobile banking ka language change kar sakte hain kya", "completion": "review"}
+{"prompt": "Password badla fir bhi web portal me sign in nahi hota", "completion": "access"}
+{"prompt": "राशन का पैसा दो बार कट गया", "completion": "duplicate"}
+{"prompt": "Please check this. Where is the refund for my grocery order after cancellation Please help.", "completion": "refund"}
+{"prompt": "Can I change the display language in the bank website", "completion": "review"}
+{"prompt": "Zara dekho. grocery order ke liye ek payment pe do deduction hue Ab kya karu?", "completion": "duplicate"}
+{"prompt": "एक सवाल है। ऐप का शुल्क कितना है क्या करूँ?", "completion": "review"}
+{"prompt": "Just following up. The same debit for the ticket appeared twice What should I do?", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। बिजली के बिल का भुगतान विफल हुआ पैसा कब लौटेगा मदद करें।", "completion": "refund"}
+{"prompt": "Please check this. Still waiting for a reversal after payment failed for my grocery order Please help.", "completion": "refund"}
+{"prompt": "Zara dekho. ticket ka refund process ho gaya lekin balance same hai Ab kya karu?", "completion": "refund"}
+{"prompt": "एक सवाल है। सदस्यता की रकम दोबारा काट ली गई क्या करूँ?", "completion": "duplicate"}
+{"prompt": "Please check this. The login code for the payment app never comes Please help.", "completion": "access"}
+{"prompt": "कृपया देखिए। बैंक की वेबसाइट की भाषा कैसे बदलूँ मदद करें।", "completion": "review"}
+{"prompt": "मेरा पैसा निकला पर प्राप्तकर्ता के खाते में नहीं आया", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. subscription ka payment fail hua reversal kab aayega Ab kya karu?", "completion": "refund"}
+{"prompt": "Please check this. Where is the refund for the cab ride after cancellation Please help.", "completion": "refund"}
+{"prompt": "Hello support team, could you please look into this for me? I returned the item and still have no money back", "completion": "refund"}
+{"prompt": "कृपया देखिए। राशन का पैसा दो बार कट गया मदद करें।", "completion": "duplicate"}
+{"prompt": "Please check this. My sign-in on the payment app is blocked Please help.", "completion": "access"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। गलत पिन से खाता बंद हो गया", "completion": "access"}
+{"prompt": "Why did I get charged again for the ticket", "completion": "duplicate"}
+{"prompt": "पोर्टल का शुल्क कितना है", "completion": "review"}
+{"prompt": "कृपया देखिए। टैक्सी के लिए एक भुगतान किया फिर दो बार कटौती क्यों मदद करें।", "completion": "duplicate"}
+{"prompt": "पासवर्ड बदलकर भी वॉलेट में लॉगिन नहीं हो रहा", "completion": "access"}
+{"prompt": "कृपया देखिए। राशन के दोनों भुगतान मेरी अनुमति के बिना हुए मदद करें।", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. Balance kam hua par shop wale ko credit nahi hua Pls help.", "completion": "recipient_missing"}
+{"prompt": "भुगतान ऐप में प्रवेश का कोड नहीं आता", "completion": "access"}
+{"prompt": "There is an issue with my payment", "completion": "review"}
+{"prompt": "Just following up. Why did I get charged again for a recharge What should I do?", "completion": "duplicate"}
+{"prompt": "Zara dekho. Maine ticket ke liye kabhi haan nahi bola fir bhi paise kate Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "How do I view a statement in the app", "completion": "review"}
+{"prompt": "Please check this. I reset the password but mobile banking still won't let me in Please help.", "completion": "access"}
+{"prompt": "Two deductions for a recharge even though I paid once", "completion": "duplicate"}
+{"prompt": "Just following up. I reset the password but the web portal still won't let me in What should I do?", "completion": "access"}
+{"prompt": "एक सवाल है। ऐप में खाता विवरण कहाँ है क्या करूँ?", "completion": "review"}
+{"prompt": "password bhool gaya reset kaise karu", "completion": "access"}
+{"prompt": "Ek baat hai. Success dikha raha hai lekin shop wale ke paas paisa nahi aaya Pls help.", "completion": "recipient_missing"}
+{"prompt": "रकम कट गई पर विक्रेता को नहीं मिली", "completion": "recipient_missing"}
+{"prompt": "वॉलेट में खाता विवरण कहाँ है", "completion": "review"}
+{"prompt": "Just following up. The same debit for a subscription appeared twice What should I do?", "completion": "duplicate"}
+{"prompt": "रिचार्ज की रकम दोबारा काट ली गई", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। टिकट का पैसा दो बार कट गया मदद करें।", "completion": "duplicate"}
+{"prompt": "Just following up. My sign-in on the web portal is blocked What should I do?", "completion": "access"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। एक ही बिल के पैसे दो बार कटे", "completion": "duplicate"}
+{"prompt": "Hello support team, could you please look into this for me? Recipient says the transfer hasn't arrived", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। रकम कट गई पर विक्रेता को नहीं मिली मदद करें।", "completion": "recipient_missing"}
+{"prompt": "bijli bill ka paisa do baar kat gya", "completion": "duplicate"}
+{"prompt": "रकम कट गई पर दुकानदार को नहीं मिली", "completion": "recipient_missing"}
+{"prompt": "Can I change the display language in the payment app", "completion": "review"}
+{"prompt": "Just following up. Where is the refund for the cab ride after cancellation What should I do?", "completion": "refund"}
+{"prompt": "टिकट का पैसा दो बार कट गया", "completion": "duplicate"}
+{"prompt": "Just following up. I have a question about fees in the bank website What should I do?", "completion": "review"}
+{"prompt": "Please check this. Why did I get charged again for the ticket Please help.", "completion": "duplicate"}
+{"prompt": "Zara dekho. Mere paise gaye par receiver ko kuch nhi mila Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "मेरे कार्ड से किसी और ने खरीदारी की", "completion": "unauthorized"}
+{"prompt": "Zara dekho. app ka login block hai Ab kya karu?", "completion": "access"}
+{"prompt": "कृपया देखिए। भुगतान ऐप में प्रवेश का कोड नहीं आता मदद करें।", "completion": "access"}
+{"prompt": "Hello support team, could you please look into this for me? Money left my account but the shopkeeper never got it", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. ticket ki ek payment pe double debit kyu Ab kya karu?", "completion": "duplicate"}
+{"prompt": "Password badla fir bhi wallet me sign in nahi hota", "completion": "access"}
+{"prompt": "Ek baat hai. Mere paise gaye par dusre bande ko kuch nhi mila Pls help.", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. Mere paise gaye par receiver ko kuch nhi mila Pls help.", "completion": "recipient_missing"}
+{"prompt": "Just following up. I reset the password but the wallet still won't let me in What should I do?", "completion": "access"}
+{"prompt": "Just following up. Two deductions for a subscription even though I paid once What should I do?", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। बिजली के बिल के लिए एक भुगतान किया फिर दो बार कटौती क्यों मदद करें।", "completion": "duplicate"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। एक बार खरीदा था रकम दुबारा कट गई", "completion": "duplicate"}
+{"prompt": "They issued a refund for my grocery order but it hasn't landed", "completion": "refund"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। ऐप में लॉगिन नहीं हो रहा", "completion": "access"}
+{"prompt": "एक सवाल है। मेरा पैसा निकला पर दुकानदार के खाते में नहीं आया क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "टिकट के लिए एक भुगतान किया फिर दो बार कटौती क्यों", "completion": "duplicate"}
+{"prompt": "Just following up. Someone used my wallet for the electricity bill without asking What should I do?", "completion": "unauthorized"}
+{"prompt": "बिजली के बिल के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले", "completion": "refund"}
+{"prompt": "Just following up. They issued a refund for the cab ride but it hasn't landed What should I do?", "completion": "refund"}
+{"prompt": "Zara dekho. Maine taxi ride ke liye kabhi haan nahi bola fir bhi paise kate Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. grocery order cancel hua par refund abhi tak nhi aaya Pls help.", "completion": "refund"}
+{"prompt": "टिकट का रिफंड अभी तक नहीं आया", "completion": "refund"}
+{"prompt": "ticket ka refund process ho gaya lekin balance same hai", "completion": "refund"}
+{"prompt": "एक सवाल है। ऐप में प्रवेश का कोड नहीं आता क्या करूँ?", "completion": "access"}
+{"prompt": "टैक्सी के लिए एक भुगतान किया फिर दो बार कटौती क्यों", "completion": "duplicate"}
+{"prompt": "The money left my bank but never reached the vendor", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। सफल लिखा है पर पैसे पाने वाले तक पैसा नहीं पहुँचा मदद करें।", "completion": "recipient_missing"}
+{"prompt": "I have a question about fees in the web portal", "completion": "review"}
+{"prompt": "कृपया देखिए। टैक्सी की रकम दोबारा काट ली गई मदद करें।", "completion": "duplicate"}
+{"prompt": "Maine subscription ke liye kabhi haan nahi bola fir bhi paise kate", "completion": "unauthorized"}
+{"prompt": "Please check this. I got a debit alert but the payee sees no money Please help.", "completion": "recipient_missing"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। पैसे की दिक्कत है", "completion": "review"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। पैसे कट गए पर दुकानदार को नहीं मिले", "completion": "recipient_missing"}
+{"prompt": "Hello support team, could you please look into this for me? My subscription was deducted twice", "completion": "duplicate"}
+{"prompt": "एक सवाल है। पासवर्ड बदलकर भी बैंक की वेबसाइट में लॉगिन नहीं हो रहा क्या करूँ?", "completion": "access"}
+{"prompt": "राशन का रिफंड अभी तक नहीं आया", "completion": "refund"}
+{"prompt": "I never made this purchase", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. taxi ride ka payment mera nahi hai Pls help.", "completion": "unauthorized"}
+{"prompt": "Hello support team, could you please look into this for me? Unknown transaction in my account", "completion": "unauthorized"}
+{"prompt": "Balance kam hua par dusre bande ko credit nahi hua", "completion": "recipient_missing"}
+{"prompt": "Please check this. Still waiting for a reversal after payment failed for the cab ride Please help.", "completion": "refund"}
+{"prompt": "बिजली के बिल की रकम दोबारा काट ली गई", "completion": "duplicate"}
+{"prompt": "टिकट की रकम दोबारा काट ली गई", "completion": "duplicate"}
+{"prompt": "एक सवाल है। बैंक की वेबसाइट में खाता विवरण कहाँ है क्या करूँ?", "completion": "review"}
+{"prompt": "Ek baat hai. mobile banking ka language change kar sakte hain kya Pls help.", "completion": "review"}
+{"prompt": "The login code for the wallet never comes", "completion": "access"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। सामान लौटा दिया फिर भी रकम नहीं मिली", "completion": "refund"}
+{"prompt": "पासवर्ड बदलकर भी मोबाइल बैंकिंग में लॉगिन नहीं हो रहा", "completion": "access"}
+{"prompt": "Just following up. The login code for the bank website never comes What should I do?", "completion": "access"}
+{"prompt": "Zara dekho. Success dikha raha hai lekin dusre bande ke paas paisa nahi aaya Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "My sign-in on the payment app is blocked", "completion": "access"}
+{"prompt": "टैक्सी के दोनों भुगतान मेरी अनुमति के बिना हुए", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। टिकट का पैसा दो बार कट गया क्या करूँ?", "completion": "duplicate"}
+{"prompt": "Password badla fir bhi payment app me sign in nahi hota", "completion": "access"}
+{"prompt": "एक सवाल है। मेरा पैसा निकला पर प्राप्तकर्ता के खाते में नहीं आया क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। रकम कट गई पर दुकानदार को नहीं मिली मदद करें।", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। मेरा पैसा निकला पर विक्रेता के खाते में नहीं आया मदद करें।", "completion": "recipient_missing"}
+{"prompt": "Please check this. Can I change the display language in the app Please help.", "completion": "review"}
+{"prompt": "The login code for the bank website never comes", "completion": "access"}
+{"prompt": "Ek baat hai. bijli bill ka payment fail hua reversal kab aayega Pls help.", "completion": "refund"}
+{"prompt": "Failed transfer reversal hasn't arrived", "completion": "refund"}
+{"prompt": "Just following up. The money left my bank but never reached the merchant What should I do?", "completion": "recipient_missing"}
+{"prompt": "Where is the refund for the electricity bill after cancellation", "completion": "refund"}
+{"prompt": "मोबाइल बैंकिंग में खाता विवरण कहाँ है", "completion": "review"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. mera address update karna hai", "completion": "review"}
+{"prompt": "रिचार्ज का पैसा दो बार कट गया", "completion": "duplicate"}
+{"prompt": "Mere paise gaye par paise lene wale ko kuch nhi mila", "completion": "recipient_missing"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. ek payment ke liye twice charge kiya", "completion": "duplicate"}
+{"prompt": "बिना मेरी अनुमति के पैसे निकाले गए", "completion": "unauthorized"}
+{"prompt": "Just following up. The money left my bank but never reached the other side What should I do?", "completion": "recipient_missing"}
+{"prompt": "How do I view a statement in mobile banking", "completion": "review"}
+{"prompt": "एक सवाल है। किसी और ने बिना पूछे सदस्यता के पैसे मेरे कार्ड से दिए क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। रकम कट गई पर दूसरे पक्ष को नहीं मिली क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "taxi ride cancel hua par refund abhi tak nhi aaya", "completion": "refund"}
+{"prompt": "They issued a refund for a recharge but it hasn't landed", "completion": "refund"}
+{"prompt": "Zara dekho. Success dikha raha hai lekin vendor ke paas paisa nahi aaya Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. ticket ka paisa do baar kat gya Ab kya karu?", "completion": "duplicate"}
+{"prompt": "एक सवाल है। भुगतान ऐप का शुल्क कितना है क्या करूँ?", "completion": "review"}
+{"prompt": "Please check this. I never approved the debit for a subscription Please help.", "completion": "unauthorized"}
+{"prompt": "Please check this. How do I view a statement in the payment app Please help.", "completion": "review"}
+{"prompt": "बिजली के बिल का भुगतान विफल हुआ पैसा कब लौटेगा", "completion": "refund"}
+{"prompt": "कृपया देखिए। ऐप की भाषा कैसे बदलूँ मदद करें।", "completion": "review"}
+{"prompt": "Where is the refund for the cab ride after cancellation", "completion": "refund"}
+{"prompt": "कृपया देखिए। राशन के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले मदद करें।", "completion": "refund"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. ek hi bill ka paisa do baar kata", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। वॉलेट में लॉगिन बंद है मदद करें।", "completion": "access"}
+{"prompt": "मेरा पैसा निकला पर दुकानदार के खाते में नहीं आया", "completion": "recipient_missing"}
+{"prompt": "सदस्यता के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले", "completion": "refund"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. password bhool gaya reset kaise karu", "completion": "access"}
+{"prompt": "I got a debit alert but the payee sees no money", "completion": "recipient_missing"}
+{"prompt": "Please check this. I have a question about fees in the payment app Please help.", "completion": "review"}
+{"prompt": "Ek baat hai. subscription ka payment mera nahi hai Pls help.", "completion": "unauthorized"}
+{"prompt": "मेरा पता बदलना है", "completion": "review"}
+{"prompt": "The money left my bank but never reached the shop", "completion": "recipient_missing"}
+{"prompt": "Hello support team, could you please look into this for me? My account is locked after entering the wrong PIN", "completion": "access"}
+{"prompt": "एक सवाल है। बिजली के बिल की रकम दोबारा काट ली गई क्या करूँ?", "completion": "duplicate"}
+{"prompt": "Zara dekho. mobile banking pe login otp nhi milta Ab kya karu?", "completion": "access"}
+{"prompt": "Zara dekho. bijli bill ke dono debit kisi aur ne kiye maine nahi Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "Please check this. The same debit for the electricity bill appeared twice Please help.", "completion": "duplicate"}
+{"prompt": "subscription ka paisa do baar kat gya", "completion": "duplicate"}
+{"prompt": "Zara dekho. taxi ride ki ek payment pe double debit kyu Ab kya karu?", "completion": "duplicate"}
+{"prompt": "Zara dekho. Balance kam hua par paise lene wale ko credit nahi hua Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "Can I change the display language in the app", "completion": "review"}
+{"prompt": "Ek baat hai. Maine bijli bill ke liye kabhi haan nahi bola fir bhi paise kate Pls help.", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। बिजली के बिल के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे मदद करें।", "completion": "unauthorized"}
+{"prompt": "app me statement kahan hai", "completion": "review"}
+{"prompt": "Just following up. The same debit for a recharge appeared twice What should I do?", "completion": "duplicate"}
+{"prompt": "mera address update karna hai", "completion": "review"}
+{"prompt": "एक सवाल है। मोबाइल बैंकिंग में प्रवेश का कोड नहीं आता क्या करूँ?", "completion": "access"}
+{"prompt": "एक सवाल है। बैंक की वेबसाइट का शुल्क कितना है क्या करूँ?", "completion": "review"}
+{"prompt": "किसी और ने बिना पूछे सदस्यता के पैसे मेरे कार्ड से दिए", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। टिकट की रकम दोबारा काट ली गई मदद करें।", "completion": "duplicate"}
+{"prompt": "Ek baat hai. bank website ka language change kar sakte hain kya Pls help.", "completion": "review"}
+{"prompt": "Ek baat hai. bijli bill ke liye ek payment pe do deduction hue Pls help.", "completion": "duplicate"}
+{"prompt": "Zara dekho. ticket ka payment fail hua reversal kab aayega Ab kya karu?", "completion": "refund"}
+{"prompt": "Success dikha raha hai lekin merchant ke paas paisa nahi aaya", "completion": "recipient_missing"}
+{"prompt": "Just following up. The same debit for the cab ride appeared twice What should I do?", "completion": "duplicate"}
+{"prompt": "पासवर्ड भूल गया कैसे बदलूँ", "completion": "access"}
+{"prompt": "Zara dekho. payment app ki fees bata do Ab kya karu?", "completion": "review"}
+{"prompt": "एक सवाल है। ऐप में लॉगिन बंद है क्या करूँ?", "completion": "access"}
+{"prompt": "एक सवाल है। टिकट के दोनों भुगतान मेरी अनुमति के बिना हुए क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "मेरे दोस्त के खाते में पैसे नहीं आए मेरे से कट गए", "completion": "recipient_missing"}
+{"prompt": "Just following up. Two deductions for a recharge even though I paid once What should I do?", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। टैक्सी के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले मदद करें।", "completion": "refund"}
+{"prompt": "mobile banking ki fees bata do", "completion": "review"}
+{"prompt": "Hello support team, could you please look into this for me? Failed transfer reversal hasn't arrived", "completion": "refund"}
+{"prompt": "पासवर्ड बदलकर भी ऐप में लॉगिन नहीं हो रहा", "completion": "access"}
+{"prompt": "bank website ka login block hai", "completion": "access"}
+{"prompt": "एक सवाल है। रकम कट गई पर विक्रेता को नहीं मिली क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "Maine grocery order ke liye kabhi haan nahi bola fir bhi paise kate", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। सदस्यता के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "bijli bill ke liye ek payment pe do deduction hue", "completion": "duplicate"}
+{"prompt": "Please check this. Two deductions for a recharge even though I paid once Please help.", "completion": "duplicate"}
+{"prompt": "Ek baat hai. Success dikha raha hai lekin vendor ke paas paisa nahi aaya Pls help.", "completion": "recipient_missing"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। एक टिकट के लिए दो भुगतान हो गए", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। रिचार्ज के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे मदद करें।", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। टिकट का भुगतान विफल हुआ पैसा कब लौटेगा मदद करें।", "completion": "refund"}
+{"prompt": "recharge cancel hua par refund abhi tak nhi aaya", "completion": "refund"}
+{"prompt": "कृपया देखिए। बिजली के बिल की रकम दोबारा काट ली गई मदद करें।", "completion": "duplicate"}
+{"prompt": "एक सवाल है। सदस्यता का रिफंड अभी तक नहीं आया क्या करूँ?", "completion": "refund"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. app mein login nahi ho raha", "completion": "access"}
+{"prompt": "Please check this. The same debit for my grocery order appeared twice Please help.", "completion": "duplicate"}
+{"prompt": "grocery order ka refund process ho gaya lekin balance same hai", "completion": "refund"}
+{"prompt": "मोबाइल बैंकिंग में प्रवेश का कोड नहीं आता", "completion": "access"}
+{"prompt": "Ek baat hai. Success dikha raha hai lekin dusre bande ke paas paisa nahi aaya Pls help.", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। ऐप में खाता विवरण कहाँ है मदद करें।", "completion": "review"}
+{"prompt": "Please check this. I have a question about fees in mobile banking Please help.", "completion": "review"}
+{"prompt": "एक सवाल है। रकम कट गई पर दुकानदार को नहीं मिली क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "Still waiting for a reversal after payment failed for my grocery order", "completion": "refund"}
+{"prompt": "Ek baat hai. wallet me statement kahan hai Pls help.", "completion": "review"}
+{"prompt": "Please check this. I did not make either of the two payments for the electricity bill Please help.", "completion": "unauthorized"}
+{"prompt": "Still waiting for a reversal after payment failed for the electricity bill", "completion": "refund"}
+{"prompt": "एक ही बिल के पैसे दो बार कटे", "completion": "duplicate"}
+{"prompt": "web portal ka language change kar sakte hain kya", "completion": "review"}
+{"prompt": "Ek baat hai. Maine subscription ke liye kabhi haan nahi bola fir bhi paise kate Pls help.", "completion": "unauthorized"}
+{"prompt": "Please check this. I never approved the debit for the electricity bill Please help.", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. recharge ka payment fail hua reversal kab aayega Pls help.", "completion": "refund"}
+{"prompt": "Ek baat hai. mobile banking ki fees bata do Pls help.", "completion": "review"}
+{"prompt": "Zara dekho. ticket ka payment mera nahi hai Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "My sign-in on mobile banking is blocked", "completion": "access"}
+{"prompt": "app ka login block hai", "completion": "access"}
+{"prompt": "कृपया देखिए। बिजली के बिल का पैसा दो बार कट गया मदद करें।", "completion": "duplicate"}
+{"prompt": "Zara dekho. taxi ride ka payment mera nahi hai Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "grocery order ke liye ek payment pe do deduction hue", "completion": "duplicate"}
+{"prompt": "Ek baat hai. wallet ka login block hai Pls help.", "completion": "access"}
+{"prompt": "Zara dekho. Password badla fir bhi wallet me sign in nahi hota Ab kya karu?", "completion": "access"}
+{"prompt": "Ek baat hai. payment app ka language change kar sakte hain kya Pls help.", "completion": "review"}
+{"prompt": "रिचार्ज के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे", "completion": "unauthorized"}
+{"prompt": "रकम कट गई पर दूसरे पक्ष को नहीं मिली", "completion": "recipient_missing"}
+{"prompt": "Please check this. I reset the password but the payment app still won't let me in Please help.", "completion": "access"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। खाते से रकम निकली पर दूसरे खाते में नहीं पहुँची", "completion": "recipient_missing"}
+{"prompt": "Recipient says the transfer hasn't arrived", "completion": "recipient_missing"}
+{"prompt": "Payment shows done, still nothing at the payee", "completion": "recipient_missing"}
+{"prompt": "Just following up. The same debit for the electricity bill appeared twice What should I do?", "completion": "duplicate"}
+{"prompt": "वॉलेट की भाषा कैसे बदलूँ", "completion": "review"}
+{"prompt": "My sign-in on the bank website is blocked", "completion": "access"}
+{"prompt": "Ek baat hai. recharge cancel hua par refund abhi tak nhi aaya Pls help.", "completion": "refund"}
+{"prompt": "Ek baat hai. Password badla fir bhi bank website me sign in nahi hota Pls help.", "completion": "access"}
+{"prompt": "Two deductions for the electricity bill even though I paid once", "completion": "duplicate"}
+{"prompt": "वॉलेट में प्रवेश का कोड नहीं आता", "completion": "access"}
+{"prompt": "Someone used my wallet for my grocery order without asking", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. Password badla fir bhi wallet me sign in nahi hota Pls help.", "completion": "access"}
+{"prompt": "Please check this. Payment shows done, still nothing at the payee Please help.", "completion": "recipient_missing"}
+{"prompt": "रिफंड भेजा गया लेकिन खाते में नहीं आया", "completion": "refund"}
+{"prompt": "Zara dekho. bijli bill ke liye ek payment pe do deduction hue Ab kya karu?", "completion": "duplicate"}
+{"prompt": "I did not make either of the two payments for a recharge", "completion": "unauthorized"}
+{"prompt": "Just following up. Still waiting for a reversal after payment failed for a recharge What should I do?", "completion": "refund"}
+{"prompt": "Success dikha raha hai lekin shop wale ke paas paisa nahi aaya", "completion": "recipient_missing"}
+{"prompt": "taxi ride ka refund process ho gaya lekin balance same hai", "completion": "refund"}
+{"prompt": "यह भुगतान मैंने नहीं किया", "completion": "unauthorized"}
+{"prompt": "Just following up. The login code for the payment app never comes What should I do?", "completion": "access"}
+{"prompt": "Can I change the display language in the wallet", "completion": "review"}
+{"prompt": "Ek baat hai. subscription ke dono debit kisi aur ne kiye maine nahi Pls help.", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। मेरा पैसा निकला पर दूसरे पक्ष के खाते में नहीं आया मदद करें।", "completion": "recipient_missing"}
+{"prompt": "Just following up. Someone used my wallet for the cab ride without asking What should I do?", "completion": "unauthorized"}
+{"prompt": "बैंक की वेबसाइट का शुल्क कितना है", "completion": "review"}
+{"prompt": "Just following up. Why did I get charged again for the ticket What should I do?", "completion": "duplicate"}
+{"prompt": "Ek baat hai. recharge ka refund process ho gaya lekin balance same hai Pls help.", "completion": "refund"}
+{"prompt": "वॉलेट में लॉगिन बंद है", "completion": "access"}
+{"prompt": "Mere paise gaye par vendor ko kuch nhi mila", "completion": "recipient_missing"}
+{"prompt": "Just following up. I reset the password but the bank website still won't let me in What should I do?", "completion": "access"}
+{"prompt": "Ek baat hai. bank website me statement kahan hai Pls help.", "completion": "review"}
+{"prompt": "एक सवाल है। बिजली के बिल का रिफंड अभी तक नहीं आया क्या करूँ?", "completion": "refund"}
+{"prompt": "सदस्यता की रकम दोबारा काट ली गई", "completion": "duplicate"}
+{"prompt": "Just following up. I have a question about fees in the app What should I do?", "completion": "review"}
+{"prompt": "Can I change the display language in mobile banking", "completion": "review"}
+{"prompt": "ऐप में लॉगिन बंद है", "completion": "access"}
+{"prompt": "कृपया देखिए। टैक्सी का पैसा दो बार कट गया मदद करें।", "completion": "duplicate"}
+{"prompt": "I did not make either of the two payments for my grocery order", "completion": "unauthorized"}
+{"prompt": "Cancelled my order but the refund is missing", "completion": "refund"}
+{"prompt": "ticket ka paisa do baar kat gya", "completion": "duplicate"}
+{"prompt": "Ek baat hai. Balance kam hua par receiver ko credit nahi hua Pls help.", "completion": "recipient_missing"}
+{"prompt": "Please check this. I did not make either of the two payments for my grocery order Please help.", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. Success dikha raha hai lekin paise lene wale ke paas paisa nahi aaya Pls help.", "completion": "recipient_missing"}
+{"prompt": "Please check this. The login code for mobile banking never comes Please help.", "completion": "access"}
+{"prompt": "Still waiting for a reversal after payment failed for a subscription", "completion": "refund"}
+{"prompt": "Zara dekho. Maine grocery order ke liye kabhi haan nahi bola fir bhi paise kate Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "Please check this. Two deductions for the cab ride even though I paid once Please help.", "completion": "duplicate"}
+{"prompt": "Zara dekho. grocery order ka payment mera nahi hai Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "Please check this. Someone used my wallet for the ticket without asking Please help.", "completion": "unauthorized"}
+{"prompt": "Please check this. The same debit for the ticket appeared twice Please help.", "completion": "duplicate"}
+{"prompt": "एक सवाल है। मेरा पैसा निकला पर दूसरे पक्ष के खाते में नहीं आया क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "Please check this. I got a debit alert but the shop sees no money Please help.", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. Mere paise gaye par vendor ko kuch nhi mila Pls help.", "completion": "recipient_missing"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. return kar diya paisa kab milega wapas", "completion": "refund"}
+{"prompt": "I reset the password but the wallet still won't let me in", "completion": "access"}
+{"prompt": "कृपया देखिए। बैंक की वेबसाइट में खाता विवरण कहाँ है मदद करें।", "completion": "review"}
+{"prompt": "Hello support team, could you please look into this for me? I did not authorize this debit", "completion": "unauthorized"}
+{"prompt": "Just following up. Payment shows done, still nothing at the shop What should I do?", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. web portal me statement kahan hai Ab kya karu?", "completion": "review"}
+{"prompt": "मेरा पैसा निकला पर सामने वाले के खाते में नहीं आया", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। बिजली के बिल के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "सदस्यता का पैसा दो बार कट गया", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। सदस्यता का पैसा दो बार कट गया मदद करें।", "completion": "duplicate"}
+{"prompt": "एक सवाल है। रिचार्ज के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले क्या करूँ?", "completion": "refund"}
+{"prompt": "वॉलेट का शुल्क कितना है", "completion": "review"}
+{"prompt": "I have a question about fees in the payment app", "completion": "review"}
+{"prompt": "एक सवाल है। वॉलेट का शुल्क कितना है क्या करूँ?", "completion": "review"}
+{"prompt": "मुझे मदद चाहिए", "completion": "review"}
+{"prompt": "एक सवाल है। टैक्सी के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले क्या करूँ?", "completion": "refund"}
+{"prompt": "failed payment ka reversal pending hai", "completion": "refund"}
+{"prompt": "Maine recharge ke liye kabhi haan nahi bola fir bhi paise kate", "completion": "unauthorized"}
+{"prompt": "Please check this. Payment shows done, still nothing at the shop Please help.", "completion": "recipient_missing"}
+{"prompt": "ticket cancel hua par refund abhi tak nhi aaya", "completion": "refund"}
+{"prompt": "एक सवाल है। राशन के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "बैंक की वेबसाइट में लॉगिन बंद है", "completion": "access"}
+{"prompt": "Zara dekho. recharge ki ek payment pe double debit kyu Ab kya karu?", "completion": "duplicate"}
+{"prompt": "Please check this. Someone used my wallet for the electricity bill without asking Please help.", "completion": "unauthorized"}
+{"prompt": "They issued a refund for the ticket but it hasn't landed", "completion": "refund"}
+{"prompt": "I reset the password but the app still won't let me in", "completion": "access"}
+{"prompt": "पोर्टल की भाषा कैसे बदलूँ", "completion": "review"}
+{"prompt": "Hello support team, could you please look into this for me? I never made this purchase", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. subscription ki ek payment pe double debit kyu Pls help.", "completion": "duplicate"}
+{"prompt": "Please check this. The money left my bank but never reached the merchant Please help.", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. taxi ride cancel hua par refund abhi tak nhi aaya Pls help.", "completion": "refund"}
+{"prompt": "Please check this. My sign-in on the wallet is blocked Please help.", "completion": "access"}
+{"prompt": "Ek baat hai. web portal pe login otp nhi milta Pls help.", "completion": "access"}
+{"prompt": "Two deductions for a subscription even though I paid once", "completion": "duplicate"}
+{"prompt": "Payment shows done, still nothing at the merchant", "completion": "recipient_missing"}
+{"prompt": "Just following up. My sign-in on mobile banking is blocked What should I do?", "completion": "access"}
+{"prompt": "Just following up. I reset the password but the payment app still won't let me in What should I do?", "completion": "access"}
+{"prompt": "Ek baat hai. ticket ki ek payment pe double debit kyu Pls help.", "completion": "duplicate"}
+{"prompt": "Please check this. Why did I get charged again for a subscription Please help.", "completion": "duplicate"}
+{"prompt": "Ek baat hai. Mere paise gaye par paise lene wale ko kuch nhi mila Pls help.", "completion": "recipient_missing"}
+{"prompt": "सदस्यता का भुगतान विफल हुआ पैसा कब लौटेगा", "completion": "refund"}
+{"prompt": "Please check this. The money left my bank but never reached the vendor Please help.", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. app ka language change kar sakte hain kya Pls help.", "completion": "review"}
+{"prompt": "Just following up. My sign-in on the wallet is blocked What should I do?", "completion": "access"}
+{"prompt": "Zara dekho. Balance kam hua par shop wale ko credit nahi hua Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "Please check this. Someone used my wallet for the cab ride without asking Please help.", "completion": "unauthorized"}
+{"prompt": "Please check this. Someone used my wallet for a recharge without asking Please help.", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। किसी और ने बिना पूछे टिकट के पैसे मेरे कार्ड से दिए मदद करें।", "completion": "unauthorized"}
+{"prompt": "Just following up. I have a question about fees in the payment app What should I do?", "completion": "review"}
+{"prompt": "Someone used my wallet for the cab ride without asking", "completion": "unauthorized"}
+{"prompt": "Just following up. Payment shows done, still nothing at the payee What should I do?", "completion": "recipient_missing"}
+{"prompt": "Please check this. Why did I get charged again for a recharge Please help.", "completion": "duplicate"}
+{"prompt": "Zara dekho. recharge ka payment fail hua reversal kab aayega Ab kya karu?", "completion": "refund"}
+{"prompt": "bijli bill ka refund process ho gaya lekin balance same hai", "completion": "refund"}
+{"prompt": "Balance kam hua par shop wale ko credit nahi hua", "completion": "recipient_missing"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। यह भुगतान मैंने नहीं किया", "completion": "unauthorized"}
+{"prompt": "असफल भुगतान का पैसा वापस कब आएगा", "completion": "refund"}
+{"prompt": "bina permission ke amount kat gaya", "completion": "unauthorized"}
+{"prompt": "I did not make either of the two payments for a subscription", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. payment app me statement kahan hai Pls help.", "completion": "review"}
+{"prompt": "ऐप का शुल्क कितना है", "completion": "review"}
+{"prompt": "Please check this. Where is the refund for the ticket after cancellation Please help.", "completion": "refund"}
+{"prompt": "कृपया देखिए। मेरा पैसा निकला पर पैसे पाने वाले के खाते में नहीं आया मदद करें।", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। किसी और ने बिना पूछे टैक्सी के पैसे मेरे कार्ड से दिए क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। पासवर्ड बदलकर भी भुगतान ऐप में लॉगिन नहीं हो रहा क्या करूँ?", "completion": "access"}
+{"prompt": "Zara dekho. recharge ka refund process ho gaya lekin balance same hai Ab kya karu?", "completion": "refund"}
+{"prompt": "I did not make either of the two payments for the electricity bill", "completion": "unauthorized"}
+{"prompt": "Please call me back", "completion": "review"}
+{"prompt": "I never approved the debit for the ticket", "completion": "unauthorized"}
+{"prompt": "Just following up. Where is the refund for a recharge after cancellation What should I do?", "completion": "refund"}
+{"prompt": "Please check this. I reset the password but the bank website still won't let me in Please help.", "completion": "access"}
+{"prompt": "Someone else paid using my card", "completion": "unauthorized"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. galat pin dala account lock ho gaya", "completion": "access"}
+{"prompt": "mobile banking me statement kahan hai", "completion": "review"}
+{"prompt": "Just following up. Someone used my wallet for a subscription without asking What should I do?", "completion": "unauthorized"}
+{"prompt": "app ka language change kar sakte hain kya", "completion": "review"}
+{"prompt": "web portal pe login otp nhi milta", "completion": "access"}
+{"prompt": "Where is the refund for the ticket after cancellation", "completion": "refund"}
+{"prompt": "Ek baat hai. app me statement kahan hai Pls help.", "completion": "review"}
+{"prompt": "Zara dekho. grocery order ki ek payment pe double debit kyu Ab kya karu?", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। रकम कट गई पर प्राप्तकर्ता को नहीं मिली मदद करें।", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. payment app pe login otp nhi milta Pls help.", "completion": "access"}
+{"prompt": "Just following up. The login code for the wallet never comes What should I do?", "completion": "access"}
+{"prompt": "Ek baat hai. wallet ki fees bata do Pls help.", "completion": "review"}
+{"prompt": "कृपया देखिए। सफल लिखा है पर दुकानदार तक पैसा नहीं पहुँचा मदद करें।", "completion": "recipient_missing"}
+{"prompt": "UPI debit successful but beneficiary has no credit", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। पासवर्ड बदलकर भी पोर्टल में लॉगिन नहीं हो रहा क्या करूँ?", "completion": "access"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। पासवर्ड भूल गया कैसे बदलूँ", "completion": "access"}
+{"prompt": "पोर्टल में खाता विवरण कहाँ है", "completion": "review"}
+{"prompt": "Payment shows done, still nothing at the other side", "completion": "recipient_missing"}
+{"prompt": "Just following up. I got a debit alert but the other side sees no money What should I do?", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. bijli bill ki ek payment pe double debit kyu Pls help.", "completion": "duplicate"}
+{"prompt": "payment app pe login otp nhi milta", "completion": "access"}
+{"prompt": "Zara dekho. Maine subscription ke liye kabhi haan nahi bola fir bhi paise kate Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "My subscription was deducted twice", "completion": "duplicate"}
+{"prompt": "सदस्यता के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। टिकट का रिफंड अभी तक नहीं आया क्या करूँ?", "completion": "refund"}
+{"prompt": "कृपया देखिए। पासवर्ड बदलकर भी वॉलेट में लॉगिन नहीं हो रहा मदद करें।", "completion": "access"}
+{"prompt": "Zara dekho. web portal pe login otp nhi milta Ab kya karu?", "completion": "access"}
+{"prompt": "Please check this. I have a question about fees in the app Please help.", "completion": "review"}
+{"prompt": "मोबाइल बैंकिंग की भाषा कैसे बदलूँ", "completion": "review"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. paise kat gaye par saamne wale ko nahi mile", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। सदस्यता के लिए एक भुगतान किया फिर दो बार कटौती क्यों मदद करें।", "completion": "duplicate"}
+{"prompt": "Just following up. My sign-in on the app is blocked What should I do?", "completion": "access"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। मुझे मदद चाहिए", "completion": "review"}
+{"prompt": "एक सवाल है। रिचार्ज के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "Just following up. They issued a refund for my grocery order but it hasn't landed What should I do?", "completion": "refund"}
+{"prompt": "Zara dekho. ticket ke dono debit kisi aur ne kiye maine nahi Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "They issued a refund for the electricity bill but it hasn't landed", "completion": "refund"}
+{"prompt": "They issued a refund for a subscription but it hasn't landed", "completion": "refund"}
+{"prompt": "Password badla fir bhi app me sign in nahi hota", "completion": "access"}
+{"prompt": "The money left my bank but never reached the seller", "completion": "recipient_missing"}
+{"prompt": "एक टिकट के लिए दो भुगतान हो गए", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। ऐप का शुल्क कितना है मदद करें।", "completion": "review"}
+{"prompt": "payment app ki fees bata do", "completion": "review"}
+{"prompt": "राशन की रकम दोबारा काट ली गई", "completion": "duplicate"}
+{"prompt": "Someone used my wallet for a recharge without asking", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. mobile banking ka login block hai Pls help.", "completion": "access"}
+{"prompt": "Just following up. I got a debit alert but the vendor sees no money What should I do?", "completion": "recipient_missing"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. unknown debit hai mera transaction nahi hai", "completion": "unauthorized"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. OTP nahi aa raha sign in ka", "completion": "access"}
+{"prompt": "recharge ka payment mera nahi hai", "completion": "unauthorized"}
+{"prompt": "I got a debit alert but the merchant sees no money", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. taxi ride ka paisa do baar kat gya Pls help.", "completion": "duplicate"}
+{"prompt": "एक सवाल है। रकम कट गई पर प्राप्तकर्ता को नहीं मिली क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "I reset the password but the payment app still won't let me in", "completion": "access"}
+{"prompt": "Please check this. My sign-in on mobile banking is blocked Please help.", "completion": "access"}
+{"prompt": "किसी और ने बिना पूछे राशन के पैसे मेरे कार्ड से दिए", "completion": "unauthorized"}
+{"prompt": "रकम कट गई पर प्राप्तकर्ता को नहीं मिली", "completion": "recipient_missing"}
+{"prompt": "I never approved the debit for the cab ride", "completion": "unauthorized"}
+{"prompt": "ticket ka payment fail hua reversal kab aayega", "completion": "refund"}
+{"prompt": "Please check this. Why did I get charged again for the cab ride Please help.", "completion": "duplicate"}
+{"prompt": "Ek baat hai. taxi ride ki ek payment pe double debit kyu Pls help.", "completion": "duplicate"}
+{"prompt": "पासवर्ड बदलकर भी बैंक की वेबसाइट में लॉगिन नहीं हो रहा", "completion": "access"}
+{"prompt": "Zara dekho. wallet ka language change kar sakte hain kya Ab kya karu?", "completion": "review"}
+{"prompt": "एक सवाल है। टिकट की रकम दोबारा काट ली गई क्या करूँ?", "completion": "duplicate"}
+{"prompt": "एक सवाल है। वॉलेट की भाषा कैसे बदलूँ क्या करूँ?", "completion": "review"}
+{"prompt": "कृपया देखिए। किसी और ने बिना पूछे राशन के पैसे मेरे कार्ड से दिए मदद करें।", "completion": "unauthorized"}
+{"prompt": "Please check this. I reset the password but the web portal still won't let me in Please help.", "completion": "access"}
+{"prompt": "कृपया देखिए। पासवर्ड बदलकर भी बैंक की वेबसाइट में लॉगिन नहीं हो रहा मदद करें।", "completion": "access"}
+{"prompt": "एक सवाल है। सदस्यता के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले क्या करूँ?", "completion": "refund"}
+{"prompt": "Payment shows done, still nothing at the seller", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। सदस्यता के लिए एक भुगतान किया फिर दो बार कटौती क्यों क्या करूँ?", "completion": "duplicate"}
+{"prompt": "Just following up. How do I view a statement in the web portal What should I do?", "completion": "review"}
+{"prompt": "bank website pe login otp nhi milta", "completion": "access"}
+{"prompt": "एक सवाल है। भुगतान ऐप में खाता विवरण कहाँ है क्या करूँ?", "completion": "review"}
+{"prompt": "कृपया देखिए। सफल लिखा है पर प्राप्तकर्ता तक पैसा नहीं पहुँचा मदद करें।", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. Success dikha raha hai lekin merchant ke paas paisa nahi aaya Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। टिकट का रिफंड अभी तक नहीं आया मदद करें।", "completion": "refund"}
+{"prompt": "Please check this. How do I view a statement in mobile banking Please help.", "completion": "review"}
+{"prompt": "Please check this. Payment shows done, still nothing at the vendor Please help.", "completion": "recipient_missing"}
+{"prompt": "Please check this. The money left my bank but never reached the seller Please help.", "completion": "recipient_missing"}
+{"prompt": "Just following up. I never approved the debit for the electricity bill What should I do?", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। मोबाइल बैंकिंग में प्रवेश का कोड नहीं आता मदद करें।", "completion": "access"}
+{"prompt": "Mere paise gaye par dusre bande ko kuch nhi mila", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. grocery order ke liye ek payment pe do deduction hue Pls help.", "completion": "duplicate"}
+{"prompt": "एक सवाल है। भुगतान ऐप में लॉगिन बंद है क्या करूँ?", "completion": "access"}
+{"prompt": "Mere paise gaye par shop wale ko kuch nhi mila", "completion": "recipient_missing"}
+{"prompt": "Just following up. The login code for mobile banking never comes What should I do?", "completion": "access"}
+{"prompt": "कृपया देखिए। बैंक की वेबसाइट का शुल्क कितना है मदद करें।", "completion": "review"}
+{"prompt": "Just following up. Two deductions for the cab ride even though I paid once What should I do?", "completion": "duplicate"}
+{"prompt": "Please check this. I did not make either of the two payments for a subscription Please help.", "completion": "unauthorized"}
+{"prompt": "Please check this. Still waiting for a reversal after payment failed for the electricity bill Please help.", "completion": "refund"}
+{"prompt": "एक सवाल है। सफल लिखा है पर दुकानदार तक पैसा नहीं पहुँचा क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। सदस्यता की रकम दोबारा काट ली गई मदद करें।", "completion": "duplicate"}
+{"prompt": "The login code for mobile banking never comes", "completion": "access"}
+{"prompt": "कृपया देखिए। ऐप में लॉगिन बंद है मदद करें।", "completion": "access"}
+{"prompt": "Just following up. I got a debit alert but the payee sees no money What should I do?", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. Balance kam hua par dusre bande ko credit nahi hua Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "Why did I get charged again for a subscription", "completion": "duplicate"}
+{"prompt": "Ek baat hai. web portal ka login block hai Pls help.", "completion": "access"}
+{"prompt": "Zara dekho. Mere paise gaye par vendor ko kuch nhi mila Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "The same debit for the electricity bill appeared twice", "completion": "duplicate"}
+{"prompt": "Ek baat hai. bijli bill ka payment mera nahi hai Pls help.", "completion": "unauthorized"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. mera paisa debit hua receiver ka balance same hai", "completion": "recipient_missing"}
+{"prompt": "राशन के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे", "completion": "unauthorized"}
+{"prompt": "Just following up. Someone used my wallet for the ticket without asking What should I do?", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। रिचार्ज की रकम दोबारा काट ली गई क्या करूँ?", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। पासवर्ड बदलकर भी ऐप में लॉगिन नहीं हो रहा मदद करें।", "completion": "access"}
+{"prompt": "Please check this. I did not make either of the two payments for the cab ride Please help.", "completion": "unauthorized"}
+{"prompt": "Just following up. Still waiting for a reversal after payment failed for the ticket What should I do?", "completion": "refund"}
+{"prompt": "Zara dekho. grocery order ka paisa do baar kat gya Ab kya karu?", "completion": "duplicate"}
+{"prompt": "Zara dekho. payment app ka language change kar sakte hain kya Ab kya karu?", "completion": "review"}
+{"prompt": "taxi ride ke liye ek payment pe do deduction hue", "completion": "duplicate"}
+{"prompt": "एक सवाल है। मोबाइल बैंकिंग का शुल्क कितना है क्या करूँ?", "completion": "review"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। मेरे कार्ड से किसी और ने खरीदारी की", "completion": "unauthorized"}
+{"prompt": "Zara dekho. bijli bill ka payment fail hua reversal kab aayega Ab kya karu?", "completion": "refund"}
+{"prompt": "subscription ka payment mera nahi hai", "completion": "unauthorized"}
+{"prompt": "ऐप में प्रवेश का कोड नहीं आता", "completion": "access"}
+{"prompt": "एक सवाल है। रकम कट गई पर सामने वाले को नहीं मिली क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. wallet ka language change kar sakte hain kya Pls help.", "completion": "review"}
+{"prompt": "कृपया देखिए। सदस्यता के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले मदद करें।", "completion": "refund"}
+{"prompt": "कृपया देखिए। ऐप में प्रवेश का कोड नहीं आता मदद करें।", "completion": "access"}
+{"prompt": "Zara dekho. subscription ke dono debit kisi aur ne kiye maine nahi Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "wallet ki fees bata do", "completion": "review"}
+{"prompt": "पैसे कट गए पर दुकानदार को नहीं मिले", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. app ki fees bata do Pls help.", "completion": "review"}
+{"prompt": "Why did I get charged again for a recharge", "completion": "duplicate"}
+{"prompt": "Just following up. I got a debit alert but the shop sees no money What should I do?", "completion": "recipient_missing"}
+{"prompt": "Please check this. Where is the refund for a subscription after cancellation Please help.", "completion": "refund"}
+{"prompt": "Just following up. My sign-in on the payment app is blocked What should I do?", "completion": "access"}
+{"prompt": "Zara dekho. subscription ke liye ek payment pe do deduction hue Ab kya karu?", "completion": "duplicate"}
+{"prompt": "bijli bill ki ek payment pe double debit kyu", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। वॉलेट में खाता विवरण कहाँ है मदद करें।", "completion": "review"}
+{"prompt": "Password badla fir bhi mobile banking me sign in nahi hota", "completion": "access"}
+{"prompt": "पोर्टल में प्रवेश का कोड नहीं आता", "completion": "access"}
+{"prompt": "सदस्यता का रिफंड अभी तक नहीं आया", "completion": "refund"}
+{"prompt": "Why did I get charged again for the cab ride", "completion": "duplicate"}
+{"prompt": "Ek baat hai. bijli bill ke dono debit kisi aur ne kiye maine nahi Pls help.", "completion": "unauthorized"}
+{"prompt": "How do I view a statement in the wallet", "completion": "review"}
+{"prompt": "The same debit for a subscription appeared twice", "completion": "duplicate"}
+{"prompt": "I reset the password but mobile banking still won't let me in", "completion": "access"}
+{"prompt": "Please check this. I reset the password but the wallet still won't let me in Please help.", "completion": "access"}
+{"prompt": "मेरा पैसा निकला पर दूसरे पक्ष के खाते में नहीं आया", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. web portal ka login block hai Ab kya karu?", "completion": "access"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. help chahiye", "completion": "review"}
+{"prompt": "Zara dekho. recharge cancel hua par refund abhi tak nhi aaya Ab kya karu?", "completion": "refund"}
+{"prompt": "I have a question about fees in the app", "completion": "review"}
+{"prompt": "Hello support team, could you please look into this for me? Only one order but two debits", "completion": "duplicate"}
+{"prompt": "Please check this. I never approved the debit for my grocery order Please help.", "completion": "unauthorized"}
+{"prompt": "grocery order ke dono debit kisi aur ne kiye maine nahi", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। रिचार्ज के लिए एक भुगतान किया फिर दो बार कटौती क्यों क्या करूँ?", "completion": "duplicate"}
+{"prompt": "recharge ka payment fail hua reversal kab aayega", "completion": "refund"}
+{"prompt": "The login code for the app never comes", "completion": "access"}
+{"prompt": "Zara dekho. bijli bill ka paisa do baar kat gya Ab kya karu?", "completion": "duplicate"}
+{"prompt": "help chahiye", "completion": "review"}
+{"prompt": "Ek baat hai. web portal me statement kahan hai Pls help.", "completion": "review"}
+{"prompt": "Hello support team, could you please look into this for me? Please call me back", "completion": "review"}
+{"prompt": "Password badla fir bhi bank website me sign in nahi hota", "completion": "access"}
+{"prompt": "कृपया देखिए। भुगतान ऐप की भाषा कैसे बदलूँ मदद करें।", "completion": "review"}
+{"prompt": "Just following up. Payment shows done, still nothing at the other side What should I do?", "completion": "recipient_missing"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। प्रवेश का ओटीपी नहीं आया", "completion": "access"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. order cancel kiya paise wapas nahi aaye", "completion": "refund"}
+{"prompt": "Zara dekho. bank website me statement kahan hai Ab kya karu?", "completion": "review"}
+{"prompt": "Just following up. Two deductions for my grocery order even though I paid once What should I do?", "completion": "duplicate"}
+{"prompt": "I did not make either of the two payments for the cab ride", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. recharge ki ek payment pe double debit kyu Pls help.", "completion": "duplicate"}
+{"prompt": "राशन के लिए एक भुगतान किया फिर दो बार कटौती क्यों", "completion": "duplicate"}
+{"prompt": "grocery order ka payment fail hua reversal kab aayega", "completion": "refund"}
+{"prompt": "Someone used my wallet for the ticket without asking", "completion": "unauthorized"}
+{"prompt": "Please check this. How do I view a statement in the bank website Please help.", "completion": "review"}
+{"prompt": "Just following up. They issued a refund for a recharge but it hasn't landed What should I do?", "completion": "refund"}
+{"prompt": "Zara dekho. wallet me statement kahan hai Ab kya karu?", "completion": "review"}
+{"prompt": "They issued a refund for the cab ride but it hasn't landed", "completion": "refund"}
+{"prompt": "सफल लिखा है पर पैसे पाने वाले तक पैसा नहीं पहुँचा", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. Password badla fir bhi payment app me sign in nahi hota Pls help.", "completion": "access"}
+{"prompt": "कृपया देखिए। पोर्टल का शुल्क कितना है मदद करें।", "completion": "review"}
+{"prompt": "I was charged twice for one purchase", "completion": "duplicate"}
+{"prompt": "Please check this. I have a question about fees in the wallet Please help.", "completion": "review"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. refund initiate hua par credit abhi tak nahi", "completion": "refund"}
+{"prompt": "Zara dekho. mobile banking ka language change kar sakte hain kya Ab kya karu?", "completion": "review"}
+{"prompt": "भुगतान ऐप का शुल्क कितना है", "completion": "review"}
+{"prompt": "एक सवाल है। टैक्सी का भुगतान विफल हुआ पैसा कब लौटेगा क्या करूँ?", "completion": "refund"}
+{"prompt": "Where is the refund for my grocery order after cancellation", "completion": "refund"}
+{"prompt": "मोबाइल बैंकिंग का शुल्क कितना है", "completion": "review"}
+{"prompt": "Ek baat hai. Balance kam hua par merchant ko credit nahi hua Pls help.", "completion": "recipient_missing"}
+{"prompt": "I reset the password but the web portal still won't let me in", "completion": "access"}
+{"prompt": "bank website me statement kahan hai", "completion": "review"}
+{"prompt": "कृपया देखिए। मेरा पैसा निकला पर प्राप्तकर्ता के खाते में नहीं आया मदद करें।", "completion": "recipient_missing"}
+{"prompt": "mobile banking pe login otp nhi milta", "completion": "access"}
+{"prompt": "Just following up. I have a question about fees in the web portal What should I do?", "completion": "review"}
+{"prompt": "Mere paise gaye par receiver ko kuch nhi mila", "completion": "recipient_missing"}
+{"prompt": "bijli bill ka payment fail hua reversal kab aayega", "completion": "refund"}
+{"prompt": "Just following up. Why did I get charged again for my grocery order What should I do?", "completion": "duplicate"}
+{"prompt": "Zara dekho. subscription ka refund process ho gaya lekin balance same hai Ab kya karu?", "completion": "refund"}
+{"prompt": "I never approved the debit for a recharge", "completion": "unauthorized"}
+{"prompt": "My sign-in on the wallet is blocked", "completion": "access"}
+{"prompt": "ek payment ke liye twice charge kiya", "completion": "duplicate"}
+{"prompt": "recharge ka refund process ho gaya lekin balance same hai", "completion": "refund"}
+{"prompt": "payment app ka login block hai", "completion": "access"}
+{"prompt": "Zara dekho. grocery order ke dono debit kisi aur ne kiye maine nahi Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "Zara dekho. subscription ka payment mera nahi hai Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. subscription ka refund process ho gaya lekin balance same hai Pls help.", "completion": "refund"}
+{"prompt": "Just following up. Can I change the display language in the wallet What should I do?", "completion": "review"}
+{"prompt": "एक सवाल है। राशन के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले क्या करूँ?", "completion": "refund"}
+{"prompt": "Just following up. I did not make either of the two payments for a recharge What should I do?", "completion": "unauthorized"}
+{"prompt": "bijli bill cancel hua par refund abhi tak nhi aaya", "completion": "refund"}
+{"prompt": "Zara dekho. recharge ke liye ek payment pe do deduction hue Ab kya karu?", "completion": "duplicate"}
+{"prompt": "Ek baat hai. Password badla fir bhi app me sign in nahi hota Pls help.", "completion": "access"}
+{"prompt": "कृपया देखिए। मेरा पैसा निकला पर दुकानदार के खाते में नहीं आया मदद करें।", "completion": "recipient_missing"}
+{"prompt": "Hello support team, could you please look into this for me? My card expires soon", "completion": "review"}
+{"prompt": "I never approved the debit for a subscription", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। ऐप की भाषा कैसे बदलूँ क्या करूँ?", "completion": "review"}
+{"prompt": "Please check this. The same debit for the cab ride appeared twice Please help.", "completion": "duplicate"}
+{"prompt": "रिचार्ज का रिफंड अभी तक नहीं आया", "completion": "refund"}
+{"prompt": "refund initiate hua par credit abhi tak nahi", "completion": "refund"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. account se amount gaya dost ko nahi pahuncha", "completion": "recipient_missing"}
+{"prompt": "टैक्सी का पैसा दो बार कट गया", "completion": "duplicate"}
+{"prompt": "Where is the refund for a subscription after cancellation", "completion": "refund"}
+{"prompt": "मोबाइल बैंकिंग में लॉगिन बंद है", "completion": "access"}
+{"prompt": "कृपया देखिए। सदस्यता का भुगतान विफल हुआ पैसा कब लौटेगा मदद करें।", "completion": "refund"}
+{"prompt": "ऑर्डर रद्द किया था पैसे वापस नहीं आए", "completion": "refund"}
+{"prompt": "Just following up. Where is the refund for a subscription after cancellation What should I do?", "completion": "refund"}
+{"prompt": "Please check this. Where is the refund for a recharge after cancellation Please help.", "completion": "refund"}
+{"prompt": "कृपया देखिए। मोबाइल बैंकिंग की भाषा कैसे बदलूँ मदद करें।", "completion": "review"}
+{"prompt": "Just following up. I never approved the debit for a recharge What should I do?", "completion": "unauthorized"}
+{"prompt": "Just following up. They issued a refund for a subscription but it hasn't landed What should I do?", "completion": "refund"}
+{"prompt": "एक सवाल है। रिचार्ज के दोनों भुगतान मेरी अनुमति के बिना हुए क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "रिचार्ज के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले", "completion": "refund"}
+{"prompt": "Just following up. Still waiting for a reversal after payment failed for the electricity bill What should I do?", "completion": "refund"}
+{"prompt": "Please check this. I never approved the debit for a recharge Please help.", "completion": "unauthorized"}
+{"prompt": "Balance kam hua par vendor ko credit nahi hua", "completion": "recipient_missing"}
+{"prompt": "payment app ka language change kar sakte hain kya", "completion": "review"}
+{"prompt": "Ek baat hai. recharge ka payment mera nahi hai Pls help.", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। सफल लिखा है पर दूसरे पक्ष तक पैसा नहीं पहुँचा मदद करें।", "completion": "recipient_missing"}
+{"prompt": "Please check this. The money left my bank but never reached the payee Please help.", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. app me statement kahan hai Ab kya karu?", "completion": "review"}
+{"prompt": "Just following up. The login code for the web portal never comes What should I do?", "completion": "access"}
+{"prompt": "Ek baat hai. web portal ka language change kar sakte hain kya Pls help.", "completion": "review"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. failed payment ka reversal pending hai", "completion": "refund"}
+{"prompt": "Zara dekho. wallet pe login otp nhi milta Ab kya karu?", "completion": "access"}
+{"prompt": "टैक्सी का भुगतान विफल हुआ पैसा कब लौटेगा", "completion": "refund"}
+{"prompt": "Just following up. Payment shows done, still nothing at the seller What should I do?", "completion": "recipient_missing"}
+{"prompt": "I have a question about fees in the bank website", "completion": "review"}
+{"prompt": "एक सवाल है। सदस्यता के दोनों भुगतान मेरी अनुमति के बिना हुए क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "Please check this. Still waiting for a reversal after payment failed for the ticket Please help.", "completion": "refund"}
+{"prompt": "Hello support team, could you please look into this for me? Forgot my password and cannot log in", "completion": "access"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. statement kaise milega", "completion": "review"}
+{"prompt": "सफल लिखा है पर सामने वाले तक पैसा नहीं पहुँचा", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। सफल लिखा है पर सामने वाले तक पैसा नहीं पहुँचा क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "किसी और ने बिना पूछे टिकट के पैसे मेरे कार्ड से दिए", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. ticket cancel hua par refund abhi tak nhi aaya Pls help.", "completion": "refund"}
+{"prompt": "Just following up. They issued a refund for the electricity bill but it hasn't landed What should I do?", "completion": "refund"}
+{"prompt": "Zara dekho. taxi ride cancel hua par refund abhi tak nhi aaya Ab kya karu?", "completion": "refund"}
+{"prompt": "कृपया देखिए। रिचार्ज का भुगतान विफल हुआ पैसा कब लौटेगा मदद करें।", "completion": "refund"}
+{"prompt": "Zara dekho. payment app me statement kahan hai Ab kya karu?", "completion": "review"}
+{"prompt": "grocery order cancel hua par refund abhi tak nhi aaya", "completion": "refund"}
+{"prompt": "एक सवाल है। किसी और ने बिना पूछे राशन के पैसे मेरे कार्ड से दिए क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "subscription ke liye ek payment pe do deduction hue", "completion": "duplicate"}
+{"prompt": "Still waiting for a reversal after payment failed for a recharge", "completion": "refund"}
+{"prompt": "एक सवाल है। बैंक की वेबसाइट में प्रवेश का कोड नहीं आता क्या करूँ?", "completion": "access"}
+{"prompt": "कृपया देखिए। किसी और ने बिना पूछे टैक्सी के पैसे मेरे कार्ड से दिए मदद करें।", "completion": "unauthorized"}
+{"prompt": "ऐप में लॉगिन नहीं हो रहा", "completion": "access"}
+{"prompt": "Why did I get charged again for my grocery order", "completion": "duplicate"}
+{"prompt": "subscription ki ek payment pe double debit kyu", "completion": "duplicate"}
+{"prompt": "Zara dekho. subscription cancel hua par refund abhi tak nhi aaya Ab kya karu?", "completion": "refund"}
+{"prompt": "Zara dekho. Password badla fir bhi app me sign in nahi hota Ab kya karu?", "completion": "access"}
+{"prompt": "recharge ke liye ek payment pe do deduction hue", "completion": "duplicate"}
+{"prompt": "एक सवाल है। सफल लिखा है पर विक्रेता तक पैसा नहीं पहुँचा क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "Just following up. I got a debit alert but the merchant sees no money What should I do?", "completion": "recipient_missing"}
+{"prompt": "Please check this. The login code for the app never comes Please help.", "completion": "access"}
+{"prompt": "Hello support team, could you please look into this for me? Same payment appears twice on my statement", "completion": "duplicate"}
+{"prompt": "Please check this. The money left my bank but never reached the shop Please help.", "completion": "recipient_missing"}
+{"prompt": "app pe login otp nhi milta", "completion": "access"}
+{"prompt": "राशन के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले", "completion": "refund"}
+{"prompt": "टिकट के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे", "completion": "unauthorized"}
+{"prompt": "Please check this. How do I view a statement in the web portal Please help.", "completion": "review"}
+{"prompt": "Someone used my wallet for the electricity bill without asking", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। राशन के लिए एक भुगतान किया फिर दो बार कटौती क्यों मदद करें।", "completion": "duplicate"}
+{"prompt": "Please check this. Can I change the display language in the wallet Please help.", "completion": "review"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। खाते में अनजान लेनदेन दिख रहा है", "completion": "unauthorized"}
+{"prompt": "बिजली के बिल के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे", "completion": "unauthorized"}
+{"prompt": "The same debit for the ticket appeared twice", "completion": "duplicate"}
+{"prompt": "Please check this. Why did I get charged again for my grocery order Please help.", "completion": "duplicate"}
+{"prompt": "Cannot sign into the app", "completion": "access"}
+{"prompt": "Just following up. Still waiting for a reversal after payment failed for a subscription What should I do?", "completion": "refund"}
+{"prompt": "एक सवाल है। मेरा पैसा निकला पर विक्रेता के खाते में नहीं आया क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. recharge ka paisa do baar kat gya Pls help.", "completion": "duplicate"}
+{"prompt": "एक सवाल है। मोबाइल बैंकिंग में खाता विवरण कहाँ है क्या करूँ?", "completion": "review"}
+{"prompt": "recharge ka paisa do baar kat gya", "completion": "duplicate"}
+{"prompt": "What is my balance", "completion": "review"}
+{"prompt": "Can I change the display language in the web portal", "completion": "review"}
+{"prompt": "Zara dekho. Success dikha raha hai lekin paise lene wale ke paas paisa nahi aaya Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. subscription ka paisa do baar kat gya Pls help.", "completion": "duplicate"}
+{"prompt": "टैक्सी का रिफंड अभी तक नहीं आया", "completion": "refund"}
+{"prompt": "Just following up. The money left my bank but never reached the vendor What should I do?", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. Mere paise gaye par merchant ko kuch nhi mila Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "Please check this. They issued a refund for the cab ride but it hasn't landed Please help.", "completion": "refund"}
+{"prompt": "How do I view a statement in the payment app", "completion": "review"}
+{"prompt": "कृपया देखिए। मेरा पैसा निकला पर सामने वाले के खाते में नहीं आया मदद करें।", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। रकम कट गई पर सामने वाले को नहीं मिली मदद करें।", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। टैक्सी का रिफंड अभी तक नहीं आया मदद करें।", "completion": "refund"}
+{"prompt": "Zara dekho. Mere paise gaye par paise lene wale ko kuch nhi mila Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "Where is the refund for a recharge after cancellation", "completion": "refund"}
+{"prompt": "Just following up. Payment shows done, still nothing at the merchant What should I do?", "completion": "recipient_missing"}
+{"prompt": "Just following up. I did not make either of the two payments for a subscription What should I do?", "completion": "unauthorized"}
+{"prompt": "The money left my bank but never reached the payee", "completion": "recipient_missing"}
+{"prompt": "Please check this. I never approved the debit for the cab ride Please help.", "completion": "unauthorized"}
+{"prompt": "I reset the password but the bank website still won't let me in", "completion": "access"}
+{"prompt": "ye payment maine nahi kiya", "completion": "unauthorized"}
+{"prompt": "Just following up. How do I view a statement in the payment app What should I do?", "completion": "review"}
+{"prompt": "grocery order ki ek payment pe double debit kyu", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। पोर्टल में प्रवेश का कोड नहीं आता मदद करें।", "completion": "access"}
+{"prompt": "Please check this. Still waiting for a reversal after payment failed for a subscription Please help.", "completion": "refund"}
+{"prompt": "एक सवाल है। रिचार्ज का भुगतान विफल हुआ पैसा कब लौटेगा क्या करूँ?", "completion": "refund"}
+{"prompt": "Just following up. The money left my bank but never reached the payee What should I do?", "completion": "recipient_missing"}
+{"prompt": "subscription ke dono debit kisi aur ne kiye maine nahi", "completion": "unauthorized"}
+{"prompt": "Payment shows done, still nothing at the vendor", "completion": "recipient_missing"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। मेरा पता बदलना है", "completion": "review"}
+{"prompt": "कृपया देखिए। मोबाइल बैंकिंग में खाता विवरण कहाँ है मदद करें।", "completion": "review"}
+{"prompt": "कृपया देखिए। रकम कट गई पर दूसरे पक्ष को नहीं मिली मदद करें।", "completion": "recipient_missing"}
+{"prompt": "Just following up. Why did I get charged again for the cab ride What should I do?", "completion": "duplicate"}
+{"prompt": "ticket ki ek payment pe double debit kyu", "completion": "duplicate"}
+{"prompt": "एक सवाल है। टिकट का भुगतान विफल हुआ पैसा कब लौटेगा क्या करूँ?", "completion": "refund"}
+{"prompt": "payment mein problem hai", "completion": "review"}
+{"prompt": "भुगतान सफल दिखता है लेकिन सामने वाले को पैसा नहीं मिला", "completion": "recipient_missing"}
+{"prompt": "टैक्सी की रकम दोबारा काट ली गई", "completion": "duplicate"}
+{"prompt": "mobile banking ka login block hai", "completion": "access"}
+{"prompt": "Ek baat hai. Success dikha raha hai lekin merchant ke paas paisa nahi aaya Pls help.", "completion": "recipient_missing"}
+{"prompt": "Just following up. The money left my bank but never reached the seller What should I do?", "completion": "recipient_missing"}
+{"prompt": "Maine taxi ride ke liye kabhi haan nahi bola fir bhi paise kate", "completion": "unauthorized"}
+{"prompt": "Zara dekho. wallet ki fees bata do Ab kya karu?", "completion": "review"}
+{"prompt": "किसी और ने बिना पूछे रिचार्ज के पैसे मेरे कार्ड से दिए", "completion": "unauthorized"}
+{"prompt": "Hello support team, could you please look into this for me? Cancelled my order but the refund is missing", "completion": "refund"}
+{"prompt": "एक सवाल है। बिजली के बिल का पैसा दो बार कट गया क्या करूँ?", "completion": "duplicate"}
+{"prompt": "recharge ki ek payment pe double debit kyu", "completion": "duplicate"}
+{"prompt": "Ek baat hai. Maine recharge ke liye kabhi haan nahi bola fir bhi paise kate Pls help.", "completion": "unauthorized"}
+{"prompt": "एक बार खरीदा था रकम दुबारा कट गई", "completion": "duplicate"}
+{"prompt": "Please check this. Payment shows done, still nothing at the merchant Please help.", "completion": "recipient_missing"}
+{"prompt": "Maine bijli bill ke liye kabhi haan nahi bola fir bhi paise kate", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। पोर्टल की भाषा कैसे बदलूँ मदद करें।", "completion": "review"}
+{"prompt": "double debit hua hai ek order pe", "completion": "duplicate"}
+{"prompt": "Please check this. My sign-in on the bank website is blocked Please help.", "completion": "access"}
+{"prompt": "ticket ke liye ek payment pe do deduction hue", "completion": "duplicate"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। असफल भुगतान का पैसा वापस कब आएगा", "completion": "refund"}
+{"prompt": "Zara dekho. mobile banking ka login block hai Ab kya karu?", "completion": "access"}
+{"prompt": "Zara dekho. payment app pe login otp nhi milta Ab kya karu?", "completion": "access"}
+{"prompt": "भुगतान ऐप में खाता विवरण कहाँ है", "completion": "review"}
+{"prompt": "कृपया देखिए। रिचार्ज के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले मदद करें।", "completion": "refund"}
+{"prompt": "Zara dekho. Mere paise gaye par shop wale ko kuch nhi mila Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "I did not make either of the two payments for the ticket", "completion": "unauthorized"}
+{"prompt": "taxi ride ka payment mera nahi hai", "completion": "unauthorized"}
+{"prompt": "Please check this. I have a question about fees in the bank website Please help.", "completion": "review"}
+{"prompt": "Just following up. Two deductions for the electricity bill even though I paid once What should I do?", "completion": "duplicate"}
+{"prompt": "एक सवाल है। बिजली के बिल का भुगतान विफल हुआ पैसा कब लौटेगा क्या करूँ?", "completion": "refund"}
+{"prompt": "subscription ka payment fail hua reversal kab aayega", "completion": "refund"}
+{"prompt": "Just following up. I got a debit alert but the seller sees no money What should I do?", "completion": "recipient_missing"}
+{"prompt": "Please check this. Payment shows done, still nothing at the seller Please help.", "completion": "recipient_missing"}
+{"prompt": "सफल लिखा है पर दूसरे पक्ष तक पैसा नहीं पहुँचा", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. grocery order ka payment mera nahi hai Pls help.", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. subscription cancel hua par refund abhi tak nhi aaya Pls help.", "completion": "refund"}
+{"prompt": "Ek baat hai. Mere paise gaye par merchant ko kuch nhi mila Pls help.", "completion": "recipient_missing"}
+{"prompt": "Balance kam hua par receiver ko credit nahi hua", "completion": "recipient_missing"}
+{"prompt": "My card expires soon", "completion": "review"}
+{"prompt": "Please check this. Someone used my wallet for a subscription without asking Please help.", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। पासवर्ड बदलकर भी मोबाइल बैंकिंग में लॉगिन नहीं हो रहा मदद करें।", "completion": "access"}
+{"prompt": "Just following up. I never approved the debit for my grocery order What should I do?", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. wallet pe login otp nhi milta Pls help.", "completion": "access"}
+{"prompt": "Someone used my wallet for a subscription without asking", "completion": "unauthorized"}
+{"prompt": "Zara dekho. Success dikha raha hai lekin shop wale ke paas paisa nahi aaya Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. ticket ka paisa do baar kat gya Pls help.", "completion": "duplicate"}
+{"prompt": "एक सवाल है। रिचार्ज का रिफंड अभी तक नहीं आया क्या करूँ?", "completion": "refund"}
+{"prompt": "Same payment appears twice on my statement", "completion": "duplicate"}
+{"prompt": "bank website ka language change kar sakte hain kya", "completion": "review"}
+{"prompt": "Just following up. The login code for the app never comes What should I do?", "completion": "access"}
+{"prompt": "Zara dekho. Maine bijli bill ke liye kabhi haan nahi bola fir bhi paise kate Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "Just following up. I did not make either of the two payments for the electricity bill What should I do?", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। टैक्सी का पैसा दो बार कट गया क्या करूँ?", "completion": "duplicate"}
+{"prompt": "I returned the item and still have no money back", "completion": "refund"}
+{"prompt": "Hello support team, could you please look into this for me? Someone else paid using my card", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। सदस्यता का रिफंड अभी तक नहीं आया मदद करें।", "completion": "refund"}
+{"prompt": "My sign-in on the app is blocked", "completion": "access"}
+{"prompt": "galat pin dala account lock ho gaya", "completion": "access"}
+{"prompt": "टिकट के दोनों भुगतान मेरी अनुमति के बिना हुए", "completion": "unauthorized"}
+{"prompt": "Just following up. I reset the password but mobile banking still won't let me in What should I do?", "completion": "access"}
+{"prompt": "एक सवाल है। वॉलेट में प्रवेश का कोड नहीं आता क्या करूँ?", "completion": "access"}
+{"prompt": "एक सवाल है। सफल लिखा है पर प्राप्तकर्ता तक पैसा नहीं पहुँचा क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। पासवर्ड बदलकर भी मोबाइल बैंकिंग में लॉगिन नहीं हो रहा क्या करूँ?", "completion": "access"}
+{"prompt": "I got a debit alert but the shop sees no money", "completion": "recipient_missing"}
+{"prompt": "सफल लिखा है पर प्राप्तकर्ता तक पैसा नहीं पहुँचा", "completion": "recipient_missing"}
+{"prompt": "Please check this. My sign-in on the web portal is blocked Please help.", "completion": "access"}
+{"prompt": "कृपया देखिए। टैक्सी के दोनों भुगतान मेरी अनुमति के बिना हुए मदद करें।", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. Balance kam hua par dusre bande ko credit nahi hua Pls help.", "completion": "recipient_missing"}
+{"prompt": "Just following up. I never approved the debit for the cab ride What should I do?", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. taxi ride ka payment fail hua reversal kab aayega Pls help.", "completion": "refund"}
+{"prompt": "एक सवाल है। पोर्टल का शुल्क कितना है क्या करूँ?", "completion": "review"}
+{"prompt": "कृपया देखिए। रकम कट गई पर पैसे पाने वाले को नहीं मिली मदद करें।", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। रकम कट गई पर पैसे पाने वाले को नहीं मिली क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। राशन के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे मदद करें।", "completion": "unauthorized"}
+{"prompt": "Just following up. Payment shows done, still nothing at the vendor What should I do?", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। किसी और ने बिना पूछे टिकट के पैसे मेरे कार्ड से दिए क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "Just following up. How do I view a statement in the bank website What should I do?", "completion": "review"}
+{"prompt": "unknown debit hai mera transaction nahi hai", "completion": "unauthorized"}
+{"prompt": "Please check this. They issued a refund for a subscription but it hasn't landed Please help.", "completion": "refund"}
+{"prompt": "Ek baat hai. Balance kam hua par vendor ko credit nahi hua Pls help.", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. Password badla fir bhi mobile banking me sign in nahi hota Ab kya karu?", "completion": "access"}
+{"prompt": "कृपया देखिए। वॉलेट में प्रवेश का कोड नहीं आता मदद करें।", "completion": "access"}
+{"prompt": "Ek baat hai. ticket ka refund process ho gaya lekin balance same hai Pls help.", "completion": "refund"}
+{"prompt": "statement kaise milega", "completion": "review"}
+{"prompt": "एक सवाल है। पासवर्ड बदलकर भी वॉलेट में लॉगिन नहीं हो रहा क्या करूँ?", "completion": "access"}
+{"prompt": "Zara dekho. Mere paise gaye par dusre bande ko kuch nhi mila Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "Please check this. Why did I get charged again for the electricity bill Please help.", "completion": "duplicate"}
+{"prompt": "Ek baat hai. ticket ke liye ek payment pe do deduction hue Pls help.", "completion": "duplicate"}
+{"prompt": "बैलेंस कितना है", "completion": "review"}
+{"prompt": "कृपया देखिए। पासवर्ड बदलकर भी भुगतान ऐप में लॉगिन नहीं हो रहा मदद करें।", "completion": "access"}
+{"prompt": "Zara dekho. Password badla fir bhi web portal me sign in nahi hota Ab kya karu?", "completion": "access"}
+{"prompt": "Success dikha raha hai lekin dusre bande ke paas paisa nahi aaya", "completion": "recipient_missing"}
+{"prompt": "रिचार्ज के लिए एक भुगतान किया फिर दो बार कटौती क्यों", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। बिजली के बिल के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले मदद करें।", "completion": "refund"}
+{"prompt": "Zara dekho. bank website ka language change kar sakte hain kya Ab kya karu?", "completion": "review"}
+{"prompt": "एक सवाल है। पोर्टल की भाषा कैसे बदलूँ क्या करूँ?", "completion": "review"}
+{"prompt": "Ek baat hai. grocery order ka payment fail hua reversal kab aayega Pls help.", "completion": "refund"}
+{"prompt": "bijli bill ke dono debit kisi aur ne kiye maine nahi", "completion": "unauthorized"}
+{"prompt": "I never approved the debit for the electricity bill", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। मोबाइल बैंकिंग की भाषा कैसे बदलूँ क्या करूँ?", "completion": "review"}
+{"prompt": "I got a debit alert but the seller sees no money", "completion": "recipient_missing"}
+{"prompt": "The login code for the web portal never comes", "completion": "access"}
+{"prompt": "Maine ticket ke liye kabhi haan nahi bola fir bhi paise kate", "completion": "unauthorized"}
+{"prompt": "Zara dekho. app ka language change kar sakte hain kya Ab kya karu?", "completion": "review"}
+{"prompt": "Ek baat hai. app pe login otp nhi milta Pls help.", "completion": "access"}
+{"prompt": "Just following up. Still waiting for a reversal after payment failed for my grocery order What should I do?", "completion": "refund"}
+{"prompt": "भुगतान ऐप में लॉगिन बंद है", "completion": "access"}
+{"prompt": "Zara dekho. bank website ki fees bata do Ab kya karu?", "completion": "review"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। खाते में एक ही लेनदेन दो बार दिख रहा है", "completion": "duplicate"}
+{"prompt": "grocery order ka payment mera nahi hai", "completion": "unauthorized"}
+{"prompt": "Hello support team, could you please look into this for me? What is my balance", "completion": "review"}
+{"prompt": "Just following up. Where is the refund for the ticket after cancellation What should I do?", "completion": "refund"}
+{"prompt": "Two deductions for my grocery order even though I paid once", "completion": "duplicate"}
+{"prompt": "सफल लिखा है पर दुकानदार तक पैसा नहीं पहुँचा", "completion": "recipient_missing"}
+{"prompt": "Ek baat hai. bijli bill ka refund process ho gaya lekin balance same hai Pls help.", "completion": "refund"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. bina permission ke amount kat gaya", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। सदस्यता का पैसा दो बार कट गया क्या करूँ?", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। टिकट के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे मदद करें।", "completion": "unauthorized"}
+{"prompt": "Zara dekho. ticket ke liye ek payment pe do deduction hue Ab kya karu?", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। पोर्टल में लॉगिन बंद है मदद करें।", "completion": "access"}
+{"prompt": "Please check this. Can I change the display language in the bank website Please help.", "completion": "review"}
+{"prompt": "Money left my account but the shopkeeper never got it", "completion": "recipient_missing"}
+{"prompt": "खाते में अनजान लेनदेन दिख रहा है", "completion": "unauthorized"}
+{"prompt": "account se amount gaya dost ko nahi pahuncha", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। भुगतान ऐप में खाता विवरण कहाँ है मदद करें।", "completion": "review"}
+{"prompt": "Just following up. Can I change the display language in the payment app What should I do?", "completion": "review"}
+{"prompt": "I got a debit alert but the other side sees no money", "completion": "recipient_missing"}
+{"prompt": "Just following up. How do I view a statement in mobile banking What should I do?", "completion": "review"}
+{"prompt": "एक सवाल है। बिजली के बिल के लिए एक भुगतान किया फिर दो बार कटौती क्यों क्या करूँ?", "completion": "duplicate"}
+{"prompt": "Ek baat hai. payment app ki fees bata do Pls help.", "completion": "review"}
+{"prompt": "Just following up. Two deductions for the ticket even though I paid once What should I do?", "completion": "duplicate"}
+{"prompt": "Login OTP never arrived", "completion": "access"}
+{"prompt": "Just following up. I reset the password but the app still won't let me in What should I do?", "completion": "access"}
+{"prompt": "Ek baat hai. Balance kam hua par paise lene wale ko credit nahi hua Pls help.", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। टैक्सी का भुगतान विफल हुआ पैसा कब लौटेगा मदद करें।", "completion": "refund"}
+{"prompt": "Still waiting for a reversal after payment failed for the ticket", "completion": "refund"}
+{"prompt": "Zara dekho. Maine recharge ke liye kabhi haan nahi bola fir bhi paise kate Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। ऑर्डर रद्द किया था पैसे वापस नहीं आए", "completion": "refund"}
+{"prompt": "एक सवाल है। बैंक की वेबसाइट में लॉगिन बंद है क्या करूँ?", "completion": "access"}
+{"prompt": "Zara dekho. Success dikha raha hai lekin receiver ke paas paisa nahi aaya Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. mobile banking me statement kahan hai Ab kya karu?", "completion": "review"}
+{"prompt": "एक सवाल है। रिचार्ज का पैसा दो बार कट गया क्या करूँ?", "completion": "duplicate"}
+{"prompt": "Please check this. I have a question about fees in the web portal Please help.", "completion": "review"}
+{"prompt": "कृपया देखिए। टिकट के दोनों भुगतान मेरी अनुमति के बिना हुए मदद करें।", "completion": "unauthorized"}
+{"prompt": "Just following up. The money left my bank but never reached the shop What should I do?", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। किसी और ने बिना पूछे रिचार्ज के पैसे मेरे कार्ड से दिए क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। वॉलेट में खाता विवरण कहाँ है क्या करूँ?", "completion": "review"}
+{"prompt": "Just following up. Can I change the display language in the bank website What should I do?", "completion": "review"}
+{"prompt": "Just following up. Where is the refund for the electricity bill after cancellation What should I do?", "completion": "refund"}
+{"prompt": "grocery order ka paisa do baar kat gya", "completion": "duplicate"}
+{"prompt": "एक सवाल है। किसी और ने बिना पूछे बिजली के बिल के पैसे मेरे कार्ड से दिए क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "रकम कट गई पर पैसे पाने वाले को नहीं मिली", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. bank website ka login block hai Ab kya karu?", "completion": "access"}
+{"prompt": "Ek baat hai. Password badla fir bhi web portal me sign in nahi hota Pls help.", "completion": "access"}
+{"prompt": "कृपया देखिए। रिचार्ज की रकम दोबारा काट ली गई मदद करें।", "completion": "duplicate"}
+{"prompt": "Please check this. Two deductions for my grocery order even though I paid once Please help.", "completion": "duplicate"}
+{"prompt": "एक सवाल है। टिकट के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले क्या करूँ?", "completion": "refund"}
+{"prompt": "Ek baat hai. Maine ticket ke liye kabhi haan nahi bola fir bhi paise kate Pls help.", "completion": "unauthorized"}
+{"prompt": "Ek baat hai. ticket ka payment fail hua reversal kab aayega Pls help.", "completion": "refund"}
+{"prompt": "सामान लौटा दिया फिर भी रकम नहीं मिली", "completion": "refund"}
+{"prompt": "एक सवाल है। टैक्सी की रकम दोबारा काट ली गई क्या करूँ?", "completion": "duplicate"}
+{"prompt": "एक सवाल है। भुगतान ऐप में प्रवेश का कोड नहीं आता क्या करूँ?", "completion": "access"}
+{"prompt": "एक सवाल है। टिकट के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। राशन के दोनों भुगतान मेरी अनुमति के बिना हुए क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "Zara dekho. subscription ka paisa do baar kat gya Ab kya karu?", "completion": "duplicate"}
+{"prompt": "Just following up. My sign-in on the bank website is blocked What should I do?", "completion": "access"}
+{"prompt": "wallet ka login block hai", "completion": "access"}
+{"prompt": "कृपया देखिए। बिजली के बिल के दोनों भुगतान मेरी अनुमति के बिना हुए मदद करें।", "completion": "unauthorized"}
+{"prompt": "टिकट के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले", "completion": "refund"}
+{"prompt": "Please check this. I never approved the debit for the ticket Please help.", "completion": "unauthorized"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। रिफंड भेजा गया लेकिन खाते में नहीं आया", "completion": "refund"}
+{"prompt": "खाते से रकम निकली पर दूसरे खाते में नहीं पहुँची", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. subscription ki ek payment pe double debit kyu Ab kya karu?", "completion": "duplicate"}
+{"prompt": "taxi ride ka payment fail hua reversal kab aayega", "completion": "refund"}
+{"prompt": "Please check this. How do I view a statement in the app Please help.", "completion": "review"}
+{"prompt": "एक सवाल है। राशन की रकम दोबारा काट ली गई क्या करूँ?", "completion": "duplicate"}
+{"prompt": "पोर्टल में लॉगिन बंद है", "completion": "access"}
+{"prompt": "किसी और ने बिना पूछे टैक्सी के पैसे मेरे कार्ड से दिए", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। पासवर्ड बदलकर भी ऐप में लॉगिन नहीं हो रहा क्या करूँ?", "completion": "access"}
+{"prompt": "Ek baat hai. ticket ka payment mera nahi hai Pls help.", "completion": "unauthorized"}
+{"prompt": "एक सवाल है। सफल लिखा है पर दूसरे पक्ष तक पैसा नहीं पहुँचा क्या करूँ?", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. Balance kam hua par merchant ko credit nahi hua Ab kya karu?", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। टैक्सी के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे क्या करूँ?", "completion": "unauthorized"}
+{"prompt": "रिचार्ज का भुगतान विफल हुआ पैसा कब लौटेगा", "completion": "refund"}
+{"prompt": "Please check this. The same debit for a recharge appeared twice Please help.", "completion": "duplicate"}
+{"prompt": "Ek baat hai. Mere paise gaye par shop wale ko kuch nhi mila Pls help.", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। किसी और ने बिना पूछे रिचार्ज के पैसे मेरे कार्ड से दिए मदद करें।", "completion": "unauthorized"}
+{"prompt": "Please check this. They issued a refund for my grocery order but it hasn't landed Please help.", "completion": "refund"}
+{"prompt": "टैक्सी के लिए मैंने भुगतान नहीं किया फिर भी पैसे कटे", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। रिचार्ज के लिए एक भुगतान किया फिर दो बार कटौती क्यों मदद करें।", "completion": "duplicate"}
+{"prompt": "एक सवाल है। बैंक की वेबसाइट की भाषा कैसे बदलूँ क्या करूँ?", "completion": "review"}
+{"prompt": "My account is locked after entering the wrong PIN", "completion": "access"}
+{"prompt": "Please check this. Where is the refund for the electricity bill after cancellation Please help.", "completion": "refund"}
+{"prompt": "Please check this. Can I change the display language in the payment app Please help.", "completion": "review"}
+{"prompt": "Hello support team, could you please look into this for me? Merchant initiated my refund last week where is it", "completion": "refund"}
+{"prompt": "एक सवाल है। वॉलेट में लॉगिन बंद है क्या करूँ?", "completion": "access"}
+{"prompt": "कृपया देखिए। मोबाइल बैंकिंग में लॉगिन बंद है मदद करें।", "completion": "access"}
+{"prompt": "कृपया देखिए। किसी और ने बिना पूछे सदस्यता के पैसे मेरे कार्ड से दिए मदद करें।", "completion": "unauthorized"}
+{"prompt": "बिजली के बिल का पैसा दो बार कट गया", "completion": "duplicate"}
+{"prompt": "Zara dekho. taxi ride ka paisa do baar kat gya Ab kya karu?", "completion": "duplicate"}
+{"prompt": "सफल लिखा है पर विक्रेता तक पैसा नहीं पहुँचा", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। भुगतान ऐप की भाषा कैसे बदलूँ क्या करूँ?", "completion": "review"}
+{"prompt": "पासवर्ड बदलकर भी भुगतान ऐप में लॉगिन नहीं हो रहा", "completion": "access"}
+{"prompt": "एक सवाल है। टैक्सी के लिए एक भुगतान किया फिर दो बार कटौती क्यों क्या करूँ?", "completion": "duplicate"}
+{"prompt": "Just following up. The same debit for my grocery order appeared twice What should I do?", "completion": "duplicate"}
+{"prompt": "कृपया देखिए। बैंक की वेबसाइट में प्रवेश का कोड नहीं आता मदद करें।", "completion": "access"}
+{"prompt": "कृपया देखिए। सफल लिखा है पर सामने वाले तक पैसा नहीं पहुँचा मदद करें।", "completion": "recipient_missing"}
+{"prompt": "The money left my bank but never reached the other side", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। टिकट के लिए एक भुगतान किया फिर दो बार कटौती क्यों मदद करें।", "completion": "duplicate"}
+{"prompt": "टैक्सी के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले", "completion": "refund"}
+{"prompt": "Ek baat hai. mobile banking me statement kahan hai Pls help.", "completion": "review"}
+{"prompt": "wallet me statement kahan hai", "completion": "review"}
+{"prompt": "Merchant initiated my refund last week where is it", "completion": "refund"}
+{"prompt": "ticket ka payment mera nahi hai", "completion": "unauthorized"}
+{"prompt": "Please check this. They issued a refund for the ticket but it hasn't landed Please help.", "completion": "refund"}
+{"prompt": "कृपया देखिए। टिकट के पैसे वापस भेजे गए लेकिन मुझे नहीं मिले मदद करें।", "completion": "refund"}
+{"prompt": "Zara dekho. bijli bill cancel hua par refund abhi tak nhi aaya Ab kya karu?", "completion": "refund"}
+{"prompt": "Zara dekho. grocery order ka payment fail hua reversal kab aayega Ab kya karu?", "completion": "refund"}
+{"prompt": "Please check this. The money left my bank but never reached the other side Please help.", "completion": "recipient_missing"}
+{"prompt": "Zara dekho. bank website pe login otp nhi milta Ab kya karu?", "completion": "access"}
+{"prompt": "Please check this. I got a debit alert but the seller sees no money Please help.", "completion": "recipient_missing"}
+{"prompt": "एक सवाल है। मोबाइल बैंकिंग में लॉगिन बंद है क्या करूँ?", "completion": "access"}
+{"prompt": "bank website ki fees bata do", "completion": "review"}
+{"prompt": "Zara dekho. payment app ka login block hai Ab kya karu?", "completion": "access"}
+{"prompt": "Zara dekho. Password badla fir bhi payment app me sign in nahi hota Ab kya karu?", "completion": "access"}
+{"prompt": "Balance kam hua par merchant ko credit nahi hua", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। सफल लिखा है पर विक्रेता तक पैसा नहीं पहुँचा मदद करें।", "completion": "recipient_missing"}
+{"prompt": "Just following up. How do I view a statement in the wallet What should I do?", "completion": "review"}
+{"prompt": "Zara dekho. bijli bill ka payment mera nahi hai Ab kya karu?", "completion": "unauthorized"}
+{"prompt": "बिजली के बिल के दोनों भुगतान मेरी अनुमति के बिना हुए", "completion": "unauthorized"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। मेरे दोस्त के खाते में पैसे नहीं आए मेरे से कट गए", "completion": "recipient_missing"}
+{"prompt": "टिकट का भुगतान विफल हुआ पैसा कब लौटेगा", "completion": "refund"}
+{"prompt": "Two deductions for the ticket even though I paid once", "completion": "duplicate"}
+{"prompt": "Ek baat hai. bijli bill cancel hua par refund abhi tak nhi aaya Pls help.", "completion": "refund"}
+{"prompt": "Just following up. Why did I get charged again for a subscription What should I do?", "completion": "duplicate"}
+{"prompt": "Please check this. Payment shows done, still nothing at the other side Please help.", "completion": "recipient_missing"}
+{"prompt": "Hello support team, could you please look into this for me? Payment is complete on my side only", "completion": "recipient_missing"}
+{"prompt": "Success dikha raha hai lekin receiver ke paas paisa nahi aaya", "completion": "recipient_missing"}
+{"prompt": "कृपया देखिए। राशन का रिफंड अभी तक नहीं आया मदद करें।", "completion": "refund"}
+{"prompt": "कृपया देखिए। रिचार्ज के दोनों भुगतान मेरी अनुमति के बिना हुए मदद करें।", "completion": "unauthorized"}
+{"prompt": "कृपया देखिए। रिचार्ज का पैसा दो बार कट गया मदद करें।", "completion": "duplicate"}
+{"prompt": "Just following up. Can I change the display language in mobile banking What should I do?", "completion": "review"}
+{"prompt": "Please check this. Two deductions for the electricity bill even though I paid once Please help.", "completion": "duplicate"}
+{"prompt": "एक सवाल है। पोर्टल में लॉगिन बंद है क्या करूँ?", "completion": "access"}
+{"prompt": "कृपया देखिए। पासवर्ड बदलकर भी पोर्टल में लॉगिन नहीं हो रहा मदद करें।", "completion": "access"}
+{"prompt": "Ek baat hai. Maine taxi ride ke liye kabhi haan nahi bola fir bhi paise kate Pls help.", "completion": "unauthorized"}
+{"prompt": "Please check this. The same debit for a subscription appeared twice Please help.", "completion": "duplicate"}
