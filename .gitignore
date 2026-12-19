@@ -10,3 +10,5 @@ work/
 *.key
 .idea/
 .vscode/
+/metrics.json
+/challenge_metrics.json
