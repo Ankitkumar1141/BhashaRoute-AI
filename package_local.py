@@ -5,7 +5,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 files = """README.md MODEL_CARD.md requirements.txt train.py route.py probe.py
 audit.py flat.py expand.py challenge.py seed.txt test.txt challenge.txt
 train.jsonl questions.jsonl routing_pairs.jsonl bhasharoute.jsonl
-local_weights.json expanded_weights.json metrics.json challenge_metrics.json
+local_weights.json expanded_weights.json
 evaluate.py evaluation_inputs.jsonl""".split()
 archive = Path("BhashaRoute-local.zip")
 with ZipFile(archive,"w") as z:
