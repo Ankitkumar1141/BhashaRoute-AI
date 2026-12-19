@@ -1,0 +1,144 @@
+{"prompt": "Money left my account but the shopkeeper never got it", "completion": "recipient_missing"}
+{"prompt": "Hello support team, could you please look into this for me? Money left my account but the shopkeeper never got it", "completion": "recipient_missing"}
+{"prompt": "UPI debit successful but beneficiary has no credit", "completion": "recipient_missing"}
+{"prompt": "Hello support team, could you please look into this for me? UPI debit successful but beneficiary has no credit", "completion": "recipient_missing"}
+{"prompt": "Payment is complete on my side only", "completion": "recipient_missing"}
+{"prompt": "Hello support team, could you please look into this for me? Payment is complete on my side only", "completion": "recipient_missing"}
+{"prompt": "Recipient says the transfer hasn't arrived", "completion": "recipient_missing"}
+{"prompt": "Hello support team, could you please look into this for me? Recipient says the transfer hasn't arrived", "completion": "recipient_missing"}
+{"prompt": "paise kat gaye par saamne wale ko nahi mile", "completion": "recipient_missing"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. paise kat gaye par saamne wale ko nahi mile", "completion": "recipient_missing"}
+{"prompt": "mera paisa debit hua receiver ka balance same hai", "completion": "recipient_missing"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. mera paisa debit hua receiver ka balance same hai", "completion": "recipient_missing"}
+{"prompt": "UPI success hai lekin dukaan wale ko mila hi nahi", "completion": "recipient_missing"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. UPI success hai lekin dukaan wale ko mila hi nahi", "completion": "recipient_missing"}
+{"prompt": "account se amount gaya dost ko nahi pahuncha", "completion": "recipient_missing"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. account se amount gaya dost ko nahi pahuncha", "completion": "recipient_missing"}
+{"prompt": "पैसे कट गए पर दुकानदार को नहीं मिले", "completion": "recipient_missing"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। पैसे कट गए पर दुकानदार को नहीं मिले", "completion": "recipient_missing"}
+{"prompt": "खाते से रकम निकली पर दूसरे खाते में नहीं पहुँची", "completion": "recipient_missing"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। खाते से रकम निकली पर दूसरे खाते में नहीं पहुँची", "completion": "recipient_missing"}
+{"prompt": "भुगतान सफल दिखता है लेकिन सामने वाले को पैसा नहीं मिला", "completion": "recipient_missing"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। भुगतान सफल दिखता है लेकिन सामने वाले को पैसा नहीं मिला", "completion": "recipient_missing"}
+{"prompt": "मेरे दोस्त के खाते में पैसे नहीं आए मेरे से कट गए", "completion": "recipient_missing"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। मेरे दोस्त के खाते में पैसे नहीं आए मेरे से कट गए", "completion": "recipient_missing"}
+{"prompt": "I was charged twice for one purchase", "completion": "duplicate"}
+{"prompt": "Hello support team, could you please look into this for me? I was charged twice for one purchase", "completion": "duplicate"}
+{"prompt": "Same payment appears twice on my statement", "completion": "duplicate"}
+{"prompt": "Hello support team, could you please look into this for me? Same payment appears twice on my statement", "completion": "duplicate"}
+{"prompt": "Only one order but two debits", "completion": "duplicate"}
+{"prompt": "Hello support team, could you please look into this for me? Only one order but two debits", "completion": "duplicate"}
+{"prompt": "My subscription was deducted twice", "completion": "duplicate"}
+{"prompt": "Hello support team, could you please look into this for me? My subscription was deducted twice", "completion": "duplicate"}
+{"prompt": "ek hi bill ka paisa do baar kata", "completion": "duplicate"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. ek hi bill ka paisa do baar kata", "completion": "duplicate"}
+{"prompt": "double debit hua hai ek order pe", "completion": "duplicate"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. double debit hua hai ek order pe", "completion": "duplicate"}
+{"prompt": "same transaction repeat ho gaya do bar", "completion": "duplicate"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. same transaction repeat ho gaya do bar", "completion": "duplicate"}
+{"prompt": "ek payment ke liye twice charge kiya", "completion": "duplicate"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. ek payment ke liye twice charge kiya", "completion": "duplicate"}
+{"prompt": "एक ही बिल के पैसे दो बार कटे", "completion": "duplicate"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। एक ही बिल के पैसे दो बार कटे", "completion": "duplicate"}
+{"prompt": "एक टिकट के लिए दो भुगतान हो गए", "completion": "duplicate"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। एक टिकट के लिए दो भुगतान हो गए", "completion": "duplicate"}
+{"prompt": "खाते में एक ही लेनदेन दो बार दिख रहा है", "completion": "duplicate"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। खाते में एक ही लेनदेन दो बार दिख रहा है", "completion": "duplicate"}
+{"prompt": "एक बार खरीदा था रकम दुबारा कट गई", "completion": "duplicate"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। एक बार खरीदा था रकम दुबारा कट गई", "completion": "duplicate"}
+{"prompt": "Cancelled my order but the refund is missing", "completion": "refund"}
+{"prompt": "Hello support team, could you please look into this for me? Cancelled my order but the refund is missing", "completion": "refund"}
+{"prompt": "Merchant initiated my refund last week where is it", "completion": "refund"}
+{"prompt": "Hello support team, could you please look into this for me? Merchant initiated my refund last week where is it", "completion": "refund"}
+{"prompt": "I returned the item and still have no money back", "completion": "refund"}
+{"prompt": "Hello support team, could you please look into this for me? I returned the item and still have no money back", "completion": "refund"}
+{"prompt": "Failed transfer reversal hasn't arrived", "completion": "refund"}
+{"prompt": "Hello support team, could you please look into this for me? Failed transfer reversal hasn't arrived", "completion": "refund"}
+{"prompt": "order cancel kiya paise wapas nahi aaye", "completion": "refund"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. order cancel kiya paise wapas nahi aaye", "completion": "refund"}
+{"prompt": "refund initiate hua par credit abhi tak nahi", "completion": "refund"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. refund initiate hua par credit abhi tak nahi", "completion": "refund"}
+{"prompt": "failed payment ka reversal pending hai", "completion": "refund"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. failed payment ka reversal pending hai", "completion": "refund"}
+{"prompt": "return kar diya paisa kab milega wapas", "completion": "refund"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. return kar diya paisa kab milega wapas", "completion": "refund"}
+{"prompt": "ऑर्डर रद्द किया था पैसे वापस नहीं आए", "completion": "refund"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। ऑर्डर रद्द किया था पैसे वापस नहीं आए", "completion": "refund"}
+{"prompt": "रिफंड भेजा गया लेकिन खाते में नहीं आया", "completion": "refund"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। रिफंड भेजा गया लेकिन खाते में नहीं आया", "completion": "refund"}
+{"prompt": "सामान लौटा दिया फिर भी रकम नहीं मिली", "completion": "refund"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। सामान लौटा दिया फिर भी रकम नहीं मिली", "completion": "refund"}
+{"prompt": "असफल भुगतान का पैसा वापस कब आएगा", "completion": "refund"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। असफल भुगतान का पैसा वापस कब आएगा", "completion": "refund"}
+{"prompt": "I did not authorize this debit", "completion": "unauthorized"}
+{"prompt": "Hello support team, could you please look into this for me? I did not authorize this debit", "completion": "unauthorized"}
+{"prompt": "Someone else paid using my card", "completion": "unauthorized"}
+{"prompt": "Hello support team, could you please look into this for me? Someone else paid using my card", "completion": "unauthorized"}
+{"prompt": "Unknown transaction in my account", "completion": "unauthorized"}
+{"prompt": "Hello support team, could you please look into this for me? Unknown transaction in my account", "completion": "unauthorized"}
+{"prompt": "I never made this purchase", "completion": "unauthorized"}
+{"prompt": "Hello support team, could you please look into this for me? I never made this purchase", "completion": "unauthorized"}
+{"prompt": "ye payment maine nahi kiya", "completion": "unauthorized"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. ye payment maine nahi kiya", "completion": "unauthorized"}
+{"prompt": "mere card se kisi aur ne paise nikaale", "completion": "unauthorized"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. mere card se kisi aur ne paise nikaale", "completion": "unauthorized"}
+{"prompt": "bina permission ke amount kat gaya", "completion": "unauthorized"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. bina permission ke amount kat gaya", "completion": "unauthorized"}
+{"prompt": "unknown debit hai mera transaction nahi hai", "completion": "unauthorized"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. unknown debit hai mera transaction nahi hai", "completion": "unauthorized"}
+{"prompt": "यह भुगतान मैंने नहीं किया", "completion": "unauthorized"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। यह भुगतान मैंने नहीं किया", "completion": "unauthorized"}
+{"prompt": "मेरे कार्ड से किसी और ने खरीदारी की", "completion": "unauthorized"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। मेरे कार्ड से किसी और ने खरीदारी की", "completion": "unauthorized"}
+{"prompt": "बिना मेरी अनुमति के पैसे निकाले गए", "completion": "unauthorized"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। बिना मेरी अनुमति के पैसे निकाले गए", "completion": "unauthorized"}
+{"prompt": "खाते में अनजान लेनदेन दिख रहा है", "completion": "unauthorized"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। खाते में अनजान लेनदेन दिख रहा है", "completion": "unauthorized"}
+{"prompt": "Cannot sign into the app", "completion": "access"}
+{"prompt": "Hello support team, could you please look into this for me? Cannot sign into the app", "completion": "access"}
+{"prompt": "Login OTP never arrived", "completion": "access"}
+{"prompt": "Hello support team, could you please look into this for me? Login OTP never arrived", "completion": "access"}
+{"prompt": "My account is locked after entering the wrong PIN", "completion": "access"}
+{"prompt": "Hello support team, could you please look into this for me? My account is locked after entering the wrong PIN", "completion": "access"}
+{"prompt": "Forgot my password and cannot log in", "completion": "access"}
+{"prompt": "Hello support team, could you please look into this for me? Forgot my password and cannot log in", "completion": "access"}
+{"prompt": "app mein login nahi ho raha", "completion": "access"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. app mein login nahi ho raha", "completion": "access"}
+{"prompt": "OTP nahi aa raha sign in ka", "completion": "access"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. OTP nahi aa raha sign in ka", "completion": "access"}
+{"prompt": "galat pin dala account lock ho gaya", "completion": "access"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. galat pin dala account lock ho gaya", "completion": "access"}
+{"prompt": "password bhool gaya reset kaise karu", "completion": "access"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. password bhool gaya reset kaise karu", "completion": "access"}
+{"prompt": "ऐप में लॉगिन नहीं हो रहा", "completion": "access"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। ऐप में लॉगिन नहीं हो रहा", "completion": "access"}
+{"prompt": "प्रवेश का ओटीपी नहीं आया", "completion": "access"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। प्रवेश का ओटीपी नहीं आया", "completion": "access"}
+{"prompt": "गलत पिन से खाता बंद हो गया", "completion": "access"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। गलत पिन से खाता बंद हो गया", "completion": "access"}
+{"prompt": "पासवर्ड भूल गया कैसे बदलूँ", "completion": "access"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। पासवर्ड भूल गया कैसे बदलूँ", "completion": "access"}
+{"prompt": "Please call me back", "completion": "review"}
+{"prompt": "Hello support team, could you please look into this for me? Please call me back", "completion": "review"}
+{"prompt": "What is my balance", "completion": "review"}
+{"prompt": "Hello support team, could you please look into this for me? What is my balance", "completion": "review"}
+{"prompt": "My card expires soon", "completion": "review"}
+{"prompt": "Hello support team, could you please look into this for me? My card expires soon", "completion": "review"}
+{"prompt": "There is an issue with my payment", "completion": "review"}
+{"prompt": "Hello support team, could you please look into this for me? There is an issue with my payment", "completion": "review"}
+{"prompt": "help chahiye", "completion": "review"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. help chahiye", "completion": "review"}
+{"prompt": "mera address update karna hai", "completion": "review"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. mera address update karna hai", "completion": "review"}
+{"prompt": "payment mein problem hai", "completion": "review"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. payment mein problem hai", "completion": "review"}
+{"prompt": "statement kaise milega", "completion": "review"}
+{"prompt": "Namaste ji, thoda time mile toh meri baat sun lijiye. statement kaise milega", "completion": "review"}
+{"prompt": "मुझे मदद चाहिए", "completion": "review"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। मुझे मदद चाहिए", "completion": "review"}
+{"prompt": "बैलेंस कितना है", "completion": "review"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। बैलेंस कितना है", "completion": "review"}
+{"prompt": "मेरा पता बदलना है", "completion": "review"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। मेरा पता बदलना है", "completion": "review"}
+{"prompt": "पैसे की दिक्कत है", "completion": "review"}
+{"prompt": "नमस्ते, कृपया मेरी बात सुनकर इस मामले को देखिए। पैसे की दिक्कत है", "completion": "review"}
