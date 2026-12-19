@@ -1,0 +1,42 @@
+[recipient_missing]
+I authorised it and my balance dropped. The other bank says nothing came in.
+scan krke bheja tha, idhar se nikal gaya udhar zero
+भेजने वाले का खाता खाली हो गया लेकिन पाने वाले का बकाया वही है
+No refund requested. The merchant still sees no credit despite a successful debit.
+dusri taraf abhi tak amount reflect ni hua mere yaha se minus ho gya
+जिसे भेजा था उसे कुछ नहीं मिला और मेरे खाते से रुपये जा चुके हैं
+[duplicate]
+One tap at checkout left two identical entries on my bill
+ek baar swipe kiya tha lekin do alag deduction ke alert hain
+एक खरीद पर रकम दो दफा निकली है
+I did authorize the payment, but why has it posted a second time
+do alag orders nahi the ek hi tha fir bhi do charge hain
+एक ही रसीद है पर बैंक ने रकम दो बार ली है
+[refund]
+The trip was called off and I am still waiting to be reimbursed
+cancel karne ke baad bhi rakam lauti nhi
+वापसी मंजूर है फिर भी मेरे खाते में रकम नहीं जुड़ी
+The seller received the order back. Where is my money
+payment reject hua tha par paisa ab tak waps nhi mila
+लेनदेन रद्द हो चुका है फिर भी कटे पैसे नहीं लौटे
+[unauthorized]
+There were two charges overnight and neither belongs to me
+phone mere paas tha par pata nahi kisne transfer kiya
+मेरी जानकारी के बिना किसी ने मेरे खाते से भुगतान कर दिया
+I never agreed to this renewal and the money is gone
+ek baar bhi approve nai kiya ye dono entry meri nahi hain
+दो बार पैसे निकले हैं और मैंने एक बार भी नहीं निकाले
+[access]
+Can’t get past the sign in screen even after resetting everything
+verification wala sms hi nhi aa rha andar kaise jau
+सही पासवर्ड डालने पर भी ऐप खुलता नहीं
+The sign-in link keeps taking me back to the welcome screen
+baar baar pin error aata hai login ke samay
+प्रवेश के लिए भेजा हुआ कोड काम नहीं करता
+[review]
+No duplicate charge anymore. Can I switch to paper statements
+koi payment nahi karna mujhe sirf branch ka timing chahiye
+कार्ड कब तक आएगा यह बताइए
+I have a payment question but cannot explain it here
+refund mil chuka hai ab app ka colour kaise badlu
+मेरी समस्या हल हो गई है शिकायत बंद कर दीजिए
