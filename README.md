@@ -1,47 +1,84 @@
-# BhashaRoute AI v2
+<div align="center">
 
-This prototype routes short support requests written in English, Roman Hinglish or Devanagari Hindi. It returns a queue label for a human reviewer. It cannot verify payments or authorize actions.
+# BhashaRoute AI
+
+**One banking complaint in English, Hindi or Hinglish. One suggested support queue.**
+
+[![Routing service checks](https://github.com/Ankitkumar1141/BhashaRoute-AI/actions/workflows/service.yml/badge.svg?branch=main)](https://github.com/Ankitkumar1141/BhashaRoute-AI/actions/workflows/service.yml)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-v2-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Ankitkumar1141/adaption_payment_issue_classifier)
+[![Kaggle](https://img.shields.io/badge/Kaggle-v2-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/models/ankitkumar1141/bhasharoute-ai)
+
+[Try it offline](#try-it-offline) · [Run the API](#routing-api-and-monitoring) · [See results](#evaluation-results) · [Model card](MODEL_CARD.md)
+
+</div>
+
+> “I paid once but was charged twice.” → `duplicate`<br>
+> “I never approved either payment.” → `unauthorized`
+
+Both messages mention two charges. The difference is whether the sender approved a payment. BhashaRoute suggests where to send the complaint, and a support agent reviews the decision.
+
+## Try it offline
+
+From the project folder, run this command with Python 3.13. The CPU classifier is included, so you can try it without a GPU, API key or extra packages.
+
+```sh
+python route.py --expanded
+```
+
+Paste any fictional example below at the prompt. **Keep names, account numbers, passwords and transaction IDs out of the demo.**
+
+| Try typing | Suggested queue | What needs attention |
+|---|---|---|
+| same bill ka paisa do baar kata | `duplicate` | One bill, two charges |
+| Maine ye payment nahi kiya | `unauthorized` | The sender denies making the payment |
+| पैसे कट गए पर दुकानदार को नहीं मिले | `recipient_missing` | The shopkeeper never received the money |
+| My refund is still pending | `refund` | A refund or reversal is overdue |
+| मेरा लॉगिन बंद है | `access` | The customer cannot sign in |
+| How do I get a cheque book? | `review` | A general request needs a person |
 
 ## Routing API and monitoring
 
-The FastAPI service returns a suggested queue, the active model and a required human-review flag. The default Docker Compose stack runs the expanded CPU classifier for integration testing. **The v2 evaluation results below apply only to the Qwen adapter.** Publishing the files does not start a public API.
+Choose the setup that fits your goal. The `model` field in each response tells you which classifier answered.
 
-### Run the local CPU check
+| Goal | What runs | What you need |
+|---|---|---|
+| Test API requests and monitoring | `baseline` · Same CPU classifier as the demo | Python and Docker Compose |
+| Run the [v2 adapter](v2/) | `v2` · Fine-tuned Qwen3.5-2B | Matching base weights and an NVIDIA GPU for the current loader |
 
-Install Python 3.13 and Docker Compose. From the repository root, run the following commands. On Linux, grant the container users read access to the generated tokens as described in the [deployment guide](DEPLOYMENT.md#cpu-integration-check) before starting Compose.
+The adapter contains the changes learned during training. The [GPU setup guide](DEPLOYMENT.md#gpu-deployment) explains how to supply the base model and verify that v2 is running.
 
-~~~sh
+<details>
+<summary><strong>Start the local API and Prometheus</strong></summary>
+
+Run these commands from the project root. On Linux, check [token file permissions](DEPLOYMENT.md#cpu-integration-check) after generating the tokens and before starting Docker.
+
+```sh
 python init_tokens.py
 docker compose -p bhasharoute-check up -d --build --wait
 python smoke_api.py baseline --monitoring
-~~~
+```
 
-| Endpoint | Access | Purpose |
-|---|---|---|
-| `POST /v1/classify` | Routing bearer token | Classify one fictional message |
-| `GET /livez` | Local | Check that the process responds |
-| `GET /readyz` | Local | Check that the model is available |
-| `GET /metrics` | Separate metrics bearer token | Expose aggregate counters and latency to Prometheus |
+Follow the [authenticated request example](DEPLOYMENT.md#http-contract) to send `{"message":"same bill ka paisa do baar kata"}` to `POST /v1/classify` on `http://127.0.0.1:8000`.
 
-The API listens on `127.0.0.1:8000`. Send JSON such as `{"message":"same bill ka paisa do baar kata"}`. See the [authenticated Python example](DEPLOYMENT.md#http-contract). The CPU response for that example is
+```json
+{
+  "label": "duplicate",
+  "model": "baseline",
+  "human_review_required": true
+}
+```
 
-~~~json
-{"label":"duplicate","model":"baseline","human_review_required":true}
-~~~
+Check `/livez` for process health and `/readyz` for model availability. Prometheus uses a separate token for `/metrics`. Open [local alerts](http://127.0.0.1:9090/alerts) to check availability, stalled requests, unexpected labels and rejected traffic.
 
-The default limit is 60 authenticated classification attempts per minute per worker. Prometheus listens on `127.0.0.1:9090` and checks availability, stalled inference, invalid labels and rejected traffic. Alerts are visible locally. External notifications require a destination.
+Keep both services on localhost. For remote clients, use a trusted HTTPS gateway. See [operations and rollback](DEPLOYMENT.md#operations-and-rollback).
 
-### Run the v2 adapter
+Stop the local stack with `docker compose -p bhasharoute-check down`.
 
-The adapter contains learned updates to Qwen3.5-2B. Supply the matching base snapshot separately. The current v2 loader uses CUDA and FP16, so the [v2 Compose configuration](compose.v2.yaml) requests an NVIDIA GPU. It fails startup if the model cannot load. A CPU implementation of v2 would need separate validation.
-
-Follow the [GPU deployment instructions](DEPLOYMENT.md#gpu-deployment) and confirm that responses report `"model":"v2"`. Keep both services on loopback. For remote clients, terminate HTTPS at a trusted gateway to protect bearer tokens and message content in transit.
-
-Stop the CPU test stack with `docker compose -p bhasharoute-check down`.
+</details>
 
 ## Evaluation results
 
-We compared v1 with its original prompt and v2 with its revised prompt on the same synthetic complaints in English, Hindi and Hinglish. The figures reflect both the model and prompt changes.
+**V2 routed 50 of 54 fresh complaints correctly**, up from 46 for v1. These results compare the Qwen adapters, each with its own prompt. The CPU demo is a separate classifier.
 
 | Metric | v1 | v2 |
 |---|---:|---:|
@@ -49,87 +86,54 @@ We compared v1 with its original prompt and v2 with its revised prompt on the sa
 | Overall accuracy across 240 cases | 81.25% (195/240) | **93.75% (225/240)** |
 | Unauthorized transaction detection (recall) | 60% (24/40) | **97.5% (39/40)** |
 
-The 54 fresh cases were held out for the final comparison. The other 186 informed development or model selection. The synthetic labels were not independently verified.
+V2 caught 39 of 40 reports of unauthorized payments. It also flagged 10 of the other 200 complaints, up from 5 for v1. **A person should check every alert.** The model cannot confirm fraud or move money.
 
-Recall measures how often the model routed a reported unauthorized transaction to the correct queue. Of the 200 other complaints, v1 incorrectly flagged 5 and v2 flagged 10. A human reviewer should verify each alert.
+All cases were synthetic. We reserved 54 for the final test and used the other 186 during development or model selection. The labels were not independently verified.
 
-The initial v2 release used eight single-file GitHub commits on `main`. Training and evaluation ran on free Kaggle compute.
+## Training and evaluation tools
 
-## Version 2
+[Adapter weights](v2/adapter_model.safetensors) · [System prompt](v2/prompt.txt) · [Targeted examples](v2/targeted.jsonl) · [Training details](MODEL_CARD.md#training)
 
-The [v2 folder](v2/) includes the trained FP16 LoRA weights, configuration, system prompt and 144 targeted training examples. The base model is separate. The adapter suggests a queue for a human reviewer. Use fictional messages only.
+<details>
+<summary><strong>Repeat the v2 training run</strong></summary>
 
-Load the adapter with the base revision and decoding settings in the [model card](MODEL_CARD.md). Use [prompt.txt](v2/prompt.txt) for v2. The offline examples below run separate CPU classifiers.
+Adaption AutoScientist trained v1 on 1,116 fictional complaints. For v2, we added 144 examples focused on common routing mistakes and reused 72 examples from the original seed set. We ran v2 training and evaluation on free Kaggle compute.
 
-To repeat the training run on a CUDA GPU, install PyTorch, Transformers 5.20.2 with Qwen3.5 support, Accelerate, Hugging Face Hub and safetensors. From the project root run the following command, replacing MODEL_REPO with the Hugging Face repository ID linked below.
+On a CUDA host, install PyTorch, Transformers 5.20.2, Accelerate, Hugging Face Hub and safetensors. Then run
 
-~~~sh
-python train_v2.py MODEL_REPO
-~~~
+```sh
+python train_v2.py Ankitkumar1141/adaption_payment_issue_classifier
+```
 
-The script downloads the pinned v1 adapter and base model and trains on 144 targeted examples plus 72 original seed examples. It writes a new adapter to a fresh private/retrained-v2 directory. Do not use the evaluation inputs for training.
+The script downloads the pinned v1 adapter and base model. It writes the new adapter to `private/retrained-v2`, which must not already exist.
 
-## Original training and downloads
+</details>
 
-Adaption AutoScientist completed 23 of 23 supervised fine-tuning steps in one epoch. The adapted dataset contained 1,116 fictional complaints. Each original prompt was paired with its enhanced completion. Both additional data expansion settings were zero.
+<details>
+<summary><strong>Rebuild the CPU classifiers and compare predictions</strong></summary>
 
-Download the LoRA adapter from [Hugging Face](https://huggingface.co/Ankitkumar1141/adaption_payment_issue_classifier) or [Kaggle](https://www.kaggle.com/models/ankitkumar1141/bhasharoute-ai). The adapter needs compatible Qwen3.5-2B base weights. See the [model card](MODEL_CARD.md) for checkpoint details.
+Run in a fresh checkout with Python 3.13. These commands regenerate local datasets and weights.
 
-## Try a fictional complaint with the offline baseline
-
-Run `python route.py` from the repository root. The bundled weights work offline with Python alone.
-
-~~~text
-Synthetic message: same bill ka paisa do baar kata
-duplicate
-~~~
-
-The [model card](MODEL_CARD.md) also details both local classifiers. The seed model is the default. Use only fictional messages.
-
-| Label | Trigger |
-|---|---|
-| unauthorized | The sender disowns a transaction. This takes priority over the other intents. |
-| recipient_missing | A debit occurred and the intended recipient received nothing. |
-| duplicate | A single purchase resulted in multiple charges. |
-| refund | A reversal or refund is missing. |
-| access | Login, password or sign-in code problem. |
-| review | Ambiguous request or a different topic. |
-
-## Reproduce the local experiment
-
-Run with Python 3.13 and scikit-learn 1.9.0 from the project directory.
-
-~~~sh
+```sh
 python -m pip install -r requirements.txt
 python train.py
 python flat.py
 python expand.py
 python train.py
+python audit.py train.jsonl
 python challenge.py
 python probe.py --expanded
 python evaluate.py
-~~~
+```
 
-The AI-generated synthetic seed set has 12 items per label. The separate synthetic test set has four per label. The script checks exact overlap, exports train.jsonl and unlabeled questions.jsonl, and writes a local report. Keep test.txt and questions.jsonl out of training and augmentation.
+Use `python route.py` for the seed classifier or `python route.py --expanded` for the expanded classifier.
 
-The first training pass creates the seed files. The flat exporter pairs each seed with a greeting variant. The expansion script adds 972 controlled template variations and shuffles with a fixed seed. The second training pass exports both local models. The 1,116 synthetic rows contain 186 examples per class.
+The [60 comparison prompts](evaluation_inputs.jsonl) cover 24 development and 36 stress cases. Keep them out of training. To compare two checkpoints, save one JSON object per line for each, such as `{"id":0,"prediction":"recipient_missing"}`, then run
 
-The 24 cases informed the expansion strategy and should be treated as development data. A separate 36-case synthetic stress test written after freezing both models includes negation, spelling variation, resolved issues and overlapping intents.
+```sh
+python evaluate.py --base private/base.jsonl --candidate private/candidate.jsonl
+```
 
-Use `python route.py --expanded` to try the expanded weights offline. Use human review for all routing decisions.
+This smaller comparison is separate from the 240-case evaluation above. The scorer rejects missing or duplicate IDs and counts extra prose as an error.
 
-To compare other checkpoints, run each on the same 60 prompts in `evaluation_inputs.jsonl`. Keep that file out of training. Write one JSON object per line per checkpoint, for example `{"id":0,"prediction":"recipient_missing"}`. Run `python evaluate.py --base private/base.jsonl --candidate private/candidate.jsonl` for separate development and stress scores. Extra prose counts as an error. Missing or duplicate IDs cause the evaluation to stop.
-
-## Dataset findings and robustness
-
-Adaption Visualize reported 12 seed messages per class, four using Devanagari and eight using Latin script, with no duplicate user messages or invalid labels. The preliminary automatic language tags incorrectly included Portuguese. Script counts were checked separately.
-
-Run `python probe.py` to verify the counts and test sensitivity to neutral greetings. Median user message lengths ranged from 18.5 characters for review to 48 for recipient_missing.
-
-## Privacy and review
-
-Run `python route.py` to test the exported local classifier with a fictional message such as "same bill ka paisa do baar kata". Inference uses the Python standard library and local_weights.json. The training script checks predictions against scikit-learn across all 96 examples.
-
-Run `python audit.py train.jsonl` for aggregate counts and basic identifier, overlap and duplicate checks. Manual review remains necessary for names and subtle identifiers.
-
-Use fictional examples only. Exclude personal details, contact information, credentials and transaction identifiers. Check generated data for privacy, repeated examples, test overlap, ambiguous labels and language balance before training. Keep raw platform exports private. Review every suspected unauthorized transaction with a human.
+</details>
