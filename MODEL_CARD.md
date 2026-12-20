@@ -2,6 +2,22 @@
 
 A LoRA adapter for Qwen3.5-2B that suggests a human support queue for fictional payment complaints in English, Hindi and Roman Hinglish. It does not access bank accounts, verify fraud or initiate transactions.
 
+## Evaluation results
+
+We compared v1 with its original prompt and v2 with its revised prompt on the same synthetic complaints in English, Hindi and Hinglish. The figures reflect both the model and prompt changes.
+
+| Metric | v1 | v2 |
+|---|---:|---:|
+| Fresh test accuracy | 85.19% (46/54) | **92.59% (50/54)** |
+| Overall accuracy across 240 cases | 81.25% (195/240) | **93.75% (225/240)** |
+| Unauthorized transaction detection (recall) | 60% (24/40) | **97.5% (39/40)** |
+
+The 54 fresh cases were held out for the final comparison. The other 186 informed development or model selection. The synthetic labels were not independently verified.
+
+Recall measures how often the model routed a reported unauthorized transaction to the correct queue. Of the 200 other complaints, v1 incorrectly flagged 5 and v2 flagged 10. A human reviewer should verify each alert.
+
+The initial v2 release used eight single-file GitHub commits on `main`. Training and evaluation ran on free Kaggle compute.
+
 ## Use
 
 Load `Qwen/Qwen3.5-2B` at revision `15852e8c16360a2fea060d615a32b45270f8a8fc` and attach the adapter from this directory. Use `prompt.txt` as the system message. Provide one fictional complaint as the user message. Apply the base tokenizer's chat template with thinking disabled, add a generation prompt and decode greedily with a maximum of 12 new tokens. Send unexpected responses to human review.
