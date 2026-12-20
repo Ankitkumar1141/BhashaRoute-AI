@@ -1,8 +1,22 @@
-# BhashaRoute
+# BhashaRoute AI v2
 
 This prototype routes short support requests written in English, Roman Hinglish or Devanagari Hindi. It returns a queue label for a human reviewer. It cannot verify payments or authorize actions.
 
-## Trained Qwen3.5-2B adapter
+## Version 2
+
+The [v2 folder](v2/) includes the trained FP16 LoRA weights, configuration, system prompt and 144 targeted training examples. The base model is separate. The adapter suggests a queue for a human reviewer. Use fictional messages only.
+
+Load the adapter with the base revision and decoding settings in the [model card](MODEL_CARD.md). Use [prompt.txt](v2/prompt.txt) for v2. The offline examples below run separate CPU classifiers.
+
+To repeat the training run on a CUDA GPU, install PyTorch, Transformers 5.20.2 with Qwen3.5 support, Accelerate, Hugging Face Hub and safetensors. From the project root run the following command, replacing MODEL_REPO with the Hugging Face repository ID linked below.
+
+~~~sh
+python train_v2.py MODEL_REPO
+~~~
+
+The script downloads the pinned v1 adapter and base model and trains on 144 targeted examples plus 72 original seed examples. It writes a new adapter to a fresh private/retrained-v2 directory. Do not use the evaluation inputs for training.
+
+## Original training and downloads
 
 Adaption AutoScientist completed 23 of 23 supervised fine-tuning steps in one epoch. The adapted dataset contained 1,116 fictional complaints. Each original prompt was paired with its enhanced completion. Both additional data expansion settings were zero.
 
