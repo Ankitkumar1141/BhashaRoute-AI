@@ -12,3 +12,4 @@ work/
 .vscode/
 /metrics.json
 /challenge_metrics.json
+/model_weights/
