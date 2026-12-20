@@ -1,0 +1,12 @@
+**
+!Dockerfile
+!requirements-api.txt
+!api.py
+!inference.py
+!route.py
+!expanded_weights.json
+!v2/
+v2/*
+!v2/adapter_config.json
+!v2/adapter_model.safetensors
+!v2/prompt.txt
