@@ -1,6 +1,27 @@
-# BhashaRoute AI model card
+# BhashaRoute AI v2
 
-## Qwen3.5-2B LoRA adapter
+A LoRA adapter for Qwen3.5-2B that suggests a human support queue for fictional payment complaints in English, Hindi and Roman Hinglish. It does not access bank accounts, verify fraud or initiate transactions.
+
+## Use
+
+Load `Qwen/Qwen3.5-2B` at revision `15852e8c16360a2fea060d615a32b45270f8a8fc` and attach the adapter from this directory. Use `prompt.txt` as the system message. Provide one fictional complaint as the user message. Apply the base tokenizer's chat template with thinking disabled, add a generation prompt and decode greedily with a maximum of 12 new tokens. Send unexpected responses to human review.
+
+| Output | Reported concern |
+|---|---|
+| access | Sign-in trouble |
+| duplicate | Repeated charge for an intended purchase |
+| recipient_missing | A debit without corresponding payee credit |
+| refund | A missing refund or reversal |
+| review | Resolved, unclear or unrelated request |
+| unauthorized | The sender disputes authorizing a transaction |
+
+## Training
+
+The original Adaption checkpoint trained on 1,116 adapted fictional examples. Version 2 continues training the rank-16, alpha-32 adapter on 144 targeted synthetic examples and 72 replay examples from the original seed data. One pass, 36 batches of six, AdamW learning rate 0.00004, gradient clipping at 1. Only assistant label and end-token positions contribute to the loss. Base weights stay frozen.
+
+The adapter uses FP16 safetensors. Its SHA-256 is `7f18b6f5a0f6e6896cd69e2c1d40df6210d7d79170fda1d9d5a98b3f99bf3425`. Base weights are separate. Keep human review in place for every suggestion.
+
+## Original v1 checkpoint
 
 The adapter suggests one of six queues for a single fictional Hindi, English or Hinglish banking complaint. Use it for research with human review. The label unauthorized describes a reported denial and cannot establish fraud.
 
