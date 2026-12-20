@@ -1,0 +1,23 @@
+services:
+  api:
+    build:
+      target: v2
+    environment:
+      BACKEND: v2
+      BASE_DIR: /models/15852e8c16360a2fea060d615a32b45270f8a8fc
+    volumes:
+      - type: bind
+        source: ${QWEN_SNAPSHOT:?Set QWEN_SNAPSHOT to the pinned standalone snapshot directory}
+        target: /models/15852e8c16360a2fea060d615a32b45270f8a8fc
+        read_only: true
+        bind:
+          create_host_path: false
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    healthcheck:
+      start_period: 5m
