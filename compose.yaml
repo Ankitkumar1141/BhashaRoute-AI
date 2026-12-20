@@ -1,0 +1,48 @@
+services:
+  api:
+    build:
+      context: .
+      target: baseline
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      ROUTING_TOKEN_FILE: /run/secrets/routing
+      METRICS_TOKEN_FILE: /run/secrets/metrics
+      REQUESTS_PER_MINUTE: "60"
+    secrets: [routing, metrics]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    tmpfs: ["/tmp:size=256m,mode=1777"]
+    restart: unless-stopped
+    stop_grace_period: 70s
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/readyz',timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    logging:
+      options: {max-size: "10m", max-file: "3"}
+  prometheus:
+    image: prom/prometheus:v3.5.1
+    ports: ["127.0.0.1:9090:9090"]
+    volumes:
+      - ./monitoring:/etc/prometheus:ro
+      - history:/prometheus
+    secrets: [metrics]
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.retention.time=7d
+      - --storage.tsdb.retention.size=1GB
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    depends_on: [api]
+secrets:
+  routing:
+    file: ./private/secrets/routing
+  metrics:
+    file: ./private/secrets/metrics
+volumes:
+  history: {}
