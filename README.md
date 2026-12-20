@@ -2,6 +2,22 @@
 
 This prototype routes short support requests written in English, Roman Hinglish or Devanagari Hindi. It returns a queue label for a human reviewer. It cannot verify payments or authorize actions.
 
+## Evaluation results
+
+We compared v1 with its original prompt and v2 with its revised prompt on the same synthetic complaints in English, Hindi and Hinglish. The figures reflect both the model and prompt changes.
+
+| Metric | v1 | v2 |
+|---|---:|---:|
+| Fresh test accuracy | 85.19% (46/54) | **92.59% (50/54)** |
+| Overall accuracy across 240 cases | 81.25% (195/240) | **93.75% (225/240)** |
+| Unauthorized transaction detection (recall) | 60% (24/40) | **97.5% (39/40)** |
+
+The 54 fresh cases were held out for the final comparison. The other 186 informed development or model selection. The synthetic labels were not independently verified.
+
+Recall measures how often the model routed a reported unauthorized transaction to the correct queue. Of the 200 other complaints, v1 incorrectly flagged 5 and v2 flagged 10. A human reviewer should verify each alert.
+
+The initial v2 release used eight single-file GitHub commits on `main`. Training and evaluation ran on free Kaggle compute.
+
 ## Version 2
 
 The [v2 folder](v2/) includes the trained FP16 LoRA weights, configuration, system prompt and 144 targeted training examples. The base model is separate. The adapter suggests a queue for a human reviewer. Use fictional messages only.
