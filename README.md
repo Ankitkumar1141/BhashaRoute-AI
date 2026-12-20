@@ -2,6 +2,43 @@
 
 This prototype routes short support requests written in English, Roman Hinglish or Devanagari Hindi. It returns a queue label for a human reviewer. It cannot verify payments or authorize actions.
 
+## Routing API and monitoring
+
+The FastAPI service returns a suggested queue, the active model and a required human-review flag. The default Docker Compose stack runs the expanded CPU classifier for integration testing. **The v2 evaluation results below apply only to the Qwen adapter.** Publishing the files does not start a public API.
+
+### Run the local CPU check
+
+Install Python 3.13 and Docker Compose. From the repository root, run the following commands. On Linux, grant the container users read access to the generated tokens as described in the [deployment guide](DEPLOYMENT.md#cpu-integration-check) before starting Compose.
+
+~~~sh
+python init_tokens.py
+docker compose -p bhasharoute-check up -d --build --wait
+python smoke_api.py baseline --monitoring
+~~~
+
+| Endpoint | Access | Purpose |
+|---|---|---|
+| `POST /v1/classify` | Routing bearer token | Classify one fictional message |
+| `GET /livez` | Local | Check that the process responds |
+| `GET /readyz` | Local | Check that the model is available |
+| `GET /metrics` | Separate metrics bearer token | Expose aggregate counters and latency to Prometheus |
+
+The API listens on `127.0.0.1:8000`. Send JSON such as `{"message":"same bill ka paisa do baar kata"}`. See the [authenticated Python example](DEPLOYMENT.md#http-contract). The CPU response for that example is
+
+~~~json
+{"label":"duplicate","model":"baseline","human_review_required":true}
+~~~
+
+The default limit is 60 authenticated classification attempts per minute per worker. Prometheus listens on `127.0.0.1:9090` and checks availability, stalled inference, invalid labels and rejected traffic. Alerts are visible locally. External notifications require a destination.
+
+### Run the v2 adapter
+
+The adapter contains learned updates to Qwen3.5-2B. Supply the matching base snapshot separately. The current v2 loader uses CUDA and FP16, so the [v2 Compose configuration](compose.v2.yaml) requests an NVIDIA GPU. It fails startup if the model cannot load. A CPU implementation of v2 would need separate validation.
+
+Follow the [GPU deployment instructions](DEPLOYMENT.md#gpu-deployment) and confirm that responses report `"model":"v2"`. Keep both services on loopback. For remote clients, terminate HTTPS at a trusted gateway to protect bearer tokens and message content in transit.
+
+Stop the CPU test stack with `docker compose -p bhasharoute-check down`.
+
 ## Evaluation results
 
 We compared v1 with its original prompt and v2 with its revised prompt on the same synthetic complaints in English, Hindi and Hinglish. The figures reflect both the model and prompt changes.
