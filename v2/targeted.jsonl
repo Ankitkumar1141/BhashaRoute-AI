@@ -1,0 +1,144 @@
+{"prompt": "My banking session ends as soon as I enter the app", "completion": "access"}
+{"prompt": "Face unlock fails and I am locked out", "completion": "access"}
+{"prompt": "Help me sign in after switching SIMs", "completion": "access"}
+{"prompt": "ऐप में घुसते ही बाहर हो जाता हूं", "completion": "access"}
+{"prompt": "लॉगिन का पिन भूल गया खाता नहीं खुलता", "completion": "access"}
+{"prompt": "पासकोड स्वीकार नहीं हो रहा", "completion": "access"}
+{"prompt": "otp daalte hi app band ho jata hai login nahi hota", "completion": "access"}
+{"prompt": "sign in kiya aur turant session expire", "completion": "access"}
+{"prompt": "mobile badla ab bank me enter nahi ho raha", "completion": "access"}
+{"prompt": "I made the purchase but you billed it twice", "completion": "duplicate"}
+{"prompt": "One scan resulted in two debits for my lunch", "completion": "duplicate"}
+{"prompt": "I do recognise the shop but it took the price twice", "completion": "duplicate"}
+{"prompt": "सौदा मेरा है बस एक की जगह दो बार कट गया", "completion": "duplicate"}
+{"prompt": "मैंने एक पेमेंट की थी उसकी दो एंट्री हैं", "completion": "duplicate"}
+{"prompt": "एक ही सामान की कीमत फिर से काटी", "completion": "duplicate"}
+{"prompt": "payment mera hi tha par ek aur debit aa gaya", "completion": "duplicate"}
+{"prompt": "maine ek baar scan kiya tha 2 baar kat gaya", "completion": "duplicate"}
+{"prompt": "ek order pe same amount do dafa laga", "completion": "duplicate"}
+{"prompt": "I paid the clinic but they have no record of the deposit", "completion": "recipient_missing"}
+{"prompt": "My account went down and the beneficiary is still waiting", "completion": "recipient_missing"}
+{"prompt": "The debit was mine but the destination account has not been credited", "completion": "recipient_missing"}
+{"prompt": "The transfer went out from my side and didn't arrive at the other end", "completion": "recipient_missing"}
+{"prompt": "My friend says nothing came through despite the deduction", "completion": "recipient_missing"}
+{"prompt": "I sent the funds willingly and the courier has not received a penny", "completion": "recipient_missing"}
+{"prompt": "Paid my tuition and my balance dropped yet the college still shows unpaid", "completion": "recipient_missing"}
+{"prompt": "Shop has no entry for the amount that left my wallet", "completion": "recipient_missing"}
+{"prompt": "Debit confirmed on my side but no incoming payment on theirs", "completion": "recipient_missing"}
+{"prompt": "The driver is asking me to pay again because he never got my first transfer", "completion": "recipient_missing"}
+{"prompt": "My payment left here but the beneficiary balance is unchanged", "completion": "recipient_missing"}
+{"prompt": "The amount was deducted and the receiver says their account shows nothing", "completion": "recipient_missing"}
+{"prompt": "मेरे यहां से कट चुका है उधर जमा नहीं हुआ", "completion": "recipient_missing"}
+{"prompt": "मैंने अस्पताल को भेजा था उनका खाता अब भी खाली है", "completion": "recipient_missing"}
+{"prompt": "मेरे खाते से निकला उनके पास नहीं पहुंचा", "completion": "recipient_missing"}
+{"prompt": "दूधवाले ने कहा उसे रकम नहीं मिली मेरे पास कटने का संदेश है", "completion": "recipient_missing"}
+{"prompt": "अपने आप भेजे थे पर पाने वाले के खाते में नहीं चढ़े", "completion": "recipient_missing"}
+{"prompt": "किराया भेजा खाते से गया लेकिन मालिक को नहीं मिला", "completion": "recipient_missing"}
+{"prompt": "पैसा मेरी तरफ से गया उनकी तरफ कोई एंट्री नहीं", "completion": "recipient_missing"}
+{"prompt": "मैंने खुद भेजा सामने वाला अब तक इंतजार कर रहा है", "completion": "recipient_missing"}
+{"prompt": "कटने के बाद भी कॉलेज वाले फीस बाकी बता रहे हैं", "completion": "recipient_missing"}
+{"prompt": "बैंक ने काट लिया मगर ग्राहक के खाते में नहीं डाला", "completion": "recipient_missing"}
+{"prompt": "जिसको पैसे दिए थे उसका बैलेंस नहीं बढ़ा मेरा घट गया", "completion": "recipient_missing"}
+{"prompt": "मैंने भुगतान किया दुकान पर अभी भी बकाया दिख रहा है", "completion": "recipient_missing"}
+{"prompt": "mere se debit ho gaya par uske idhar kuch nahi dikha", "completion": "recipient_missing"}
+{"prompt": "maine bheja tha usko abhi tak mila hi nai", "completion": "recipient_missing"}
+{"prompt": "mujhe minus dikh raha use plus nahi", "completion": "recipient_missing"}
+{"prompt": "payment meri thi par saamne account me entry missing hai", "completion": "recipient_missing"}
+{"prompt": "mere yaha kat chuka hai udhar jama ni hua", "completion": "recipient_missing"}
+{"prompt": "auto wale ko payment nahi mili mera balance ghat chuka", "completion": "recipient_missing"}
+{"prompt": "transfer khud kiya hai receiver abhi bhi wait kar raha", "completion": "recipient_missing"}
+{"prompt": "mere bank se nikal gaya but unke bank me nahi gaya", "completion": "recipient_missing"}
+{"prompt": "clinic wale keh rahe unpaid hai yaha se paise chale gaye", "completion": "recipient_missing"}
+{"prompt": "qr pay kiya shop pe kuch show ni hua paisa mera gaya", "completion": "recipient_missing"}
+{"prompt": "hostel ka paisa bheja unko credit nai hua", "completion": "recipient_missing"}
+{"prompt": "receiver bolta hai nahi mila maine apne aap send kiya hai", "completion": "recipient_missing"}
+{"prompt": "I cancelled my trip and my money has not come back", "completion": "refund"}
+{"prompt": "My refund is marked complete yet my balance has not risen", "completion": "refund"}
+{"prompt": "My failed payment has not been reversed", "completion": "refund"}
+{"prompt": "खरीद रद्द की रकम अब भी वापस नहीं आई", "completion": "refund"}
+{"prompt": "लौटाया हुआ पैसा मेरे खाते में नहीं दिखा", "completion": "refund"}
+{"prompt": "असफल लेनदेन का रिवर्सल नहीं हुआ", "completion": "refund"}
+{"prompt": "return ho gya par mera paisa wapas kidhar hai", "completion": "refund"}
+{"prompt": "booking fail hui refund ni aya", "completion": "refund"}
+{"prompt": "reverse bola tha abhi bhi wait kar rha", "completion": "refund"}
+{"prompt": "I am signed in already and want a new cheque book", "completion": "review"}
+{"prompt": "The debit was reversed yesterday. Can I order a card", "completion": "review"}
+{"prompt": "How do I close an old account", "completion": "review"}
+{"prompt": "Payment received now thanks", "completion": "review"}
+{"prompt": "What documents are needed for a transfer", "completion": "review"}
+{"prompt": "How can I update my registered phone", "completion": "review"}
+{"prompt": "The second debit is sorted. I need an interest certificate", "completion": "review"}
+{"prompt": "I remember buying this now. Can I change my daily limit", "completion": "review"}
+{"prompt": "What time does the branch close", "completion": "review"}
+{"prompt": "अब लॉगिन हो रहा है मुझे शाखा बदलनी है", "completion": "review"}
+{"prompt": "पैसे मिल चुके हैं मोबाइल कैसे बदलूं", "completion": "review"}
+{"prompt": "नया कार्ड कब मिलेगा", "completion": "review"}
+{"prompt": "कटौती की समस्या ठीक हो गई आधार कैसे जोड़ें", "completion": "review"}
+{"prompt": "अब रकम पहुंच गई है धन्यवाद", "completion": "review"}
+{"prompt": "घर का पता बदलना है", "completion": "review"}
+{"prompt": "ब्याज का हिसाब कैसे देखें", "completion": "review"}
+{"prompt": "दोनों भुगतान मेरे ही थे मदद नहीं चाहिए", "completion": "review"}
+{"prompt": "ऐप अब खुलता है चेक कैसे मंगाऊं", "completion": "review"}
+{"prompt": "login ab sahi hai card apply kaise karu", "completion": "review"}
+{"prompt": "paisa aa gaya thanks account ka type change karna hai", "completion": "review"}
+{"prompt": "meri branch ka timing kya hai", "completion": "review"}
+{"prompt": "ab amount mil gaya hai limit kaise badhau", "completion": "review"}
+{"prompt": "mobile update karna hai bank me", "completion": "review"}
+{"prompt": "double debit ka issue khatam statement chahiye", "completion": "review"}
+{"prompt": "app ab chal rahi hai balance dekhna hai", "completion": "review"}
+{"prompt": "ye dono payment meri hi thi ab koi dikkat nahi", "completion": "review"}
+{"prompt": "passbook print kaise karu", "completion": "review"}
+{"prompt": "I did not send money to that account", "completion": "unauthorized"}
+{"prompt": "Neither of these two charges belongs to me", "completion": "unauthorized"}
+{"prompt": "I have no idea who withdrew that cash", "completion": "unauthorized"}
+{"prompt": "That transfer was made without my knowledge", "completion": "unauthorized"}
+{"prompt": "I was charged twice and I ordered nothing at all", "completion": "unauthorized"}
+{"prompt": "The debit went to a shop I have never visited", "completion": "unauthorized"}
+{"prompt": "दोनों निकासी बिना मेरी मर्जी हुईं", "completion": "unauthorized"}
+{"prompt": "मैंने कोई पैसा नहीं भेजा फिर भी कट गया", "completion": "unauthorized"}
+{"prompt": "मेरी जानकारी के बिना किसी ने कार्ड चलाया", "completion": "unauthorized"}
+{"prompt": "मेरा इन दोनों खरीद से कोई लेना देना नहीं", "completion": "unauthorized"}
+{"prompt": "जिस जगह पैसे गए वहां मैंने भुगतान ही नहीं किया", "completion": "unauthorized"}
+{"prompt": "मुझसे पूछे बिना खाते से रकम निकाली गई", "completion": "unauthorized"}
+{"prompt": "maine koi bhi transaction ni kiya dono fake hain", "completion": "unauthorized"}
+{"prompt": "mere bina puche kisine paisa nikal liya", "completion": "unauthorized"}
+{"prompt": "ye wala transfer mera bilkul nai hai", "completion": "unauthorized"}
+{"prompt": "do baar kate par maine ek baar bhi pay nahi kiya", "completion": "unauthorized"}
+{"prompt": "kisi aur ne mera card chala diya", "completion": "unauthorized"}
+{"prompt": "maine kabhi authorize hi nahi kiya ye debit", "completion": "unauthorized"}
+{"prompt": "I did not buy fuel but there is a charge from a petrol pump", "completion": "unauthorized"}
+{"prompt": "I was at work when my card paid for a movie I never watched", "completion": "unauthorized"}
+{"prompt": "I have never subscribed to this service so who is using my money", "completion": "unauthorized"}
+{"prompt": "Somebody has emptied my account while the card was with me", "completion": "unauthorized"}
+{"prompt": "I see a payment I do not recognise on my statement", "completion": "unauthorized"}
+{"prompt": "I wasn't the one sending these funds", "completion": "unauthorized"}
+{"prompt": "I have not used this card in months yet there are two purchases", "completion": "unauthorized"}
+{"prompt": "Why is there a restaurant bill when I stayed home", "completion": "unauthorized"}
+{"prompt": "I did not authorise either withdrawal", "completion": "unauthorized"}
+{"prompt": "I haven't shopped online today so these orders aren't mine", "completion": "unauthorized"}
+{"prompt": "My wallet paid for a trip I never took", "completion": "unauthorized"}
+{"prompt": "I know nothing about these payments and never agreed to them", "completion": "unauthorized"}
+{"prompt": "मैंने तो बस पकड़ी ही नहीं फिर मेरा किराया क्यों काटा", "completion": "unauthorized"}
+{"prompt": "मैं घर पर था कोई और मेरे पैसे निकाल गया", "completion": "unauthorized"}
+{"prompt": "यह खरीद मेरी नहीं है", "completion": "unauthorized"}
+{"prompt": "मुझे इन दोनों कटौतियों की जानकारी नहीं मैंने कुछ नहीं खरीदा", "completion": "unauthorized"}
+{"prompt": "मैंने किसी को पैसे भेजने की मंजूरी नहीं दी", "completion": "unauthorized"}
+{"prompt": "मेरा कार्ड मेरे पास था फिर भी किसी ने सामान खरीदा", "completion": "unauthorized"}
+{"prompt": "मेरी मर्जी के बगैर दो बार भुगतान किया गया", "completion": "unauthorized"}
+{"prompt": "मैंने तो ऑनलाइन कुछ मंगाया ही नहीं पैसे क्यों गए", "completion": "unauthorized"}
+{"prompt": "बिना बताए मेरे वॉलेट से भुगतान कर दिया", "completion": "unauthorized"}
+{"prompt": "मैं उस दुकान को जानता भी नहीं फिर ये भुगतान कैसे हुआ", "completion": "unauthorized"}
+{"prompt": "मेरी गैरमौजूदगी में कार्ड से निकासी की गई", "completion": "unauthorized"}
+{"prompt": "मैंने दोनों में से कुछ भी नहीं खरीदा", "completion": "unauthorized"}
+{"prompt": "mere se bina permission liye order place hua", "completion": "unauthorized"}
+{"prompt": "meri knowledge ke bina transfer hua hai", "completion": "unauthorized"}
+{"prompt": "maine toh petrol dalwaya hi nahi debit kaise hua", "completion": "unauthorized"}
+{"prompt": "ye dono charges ko main pehchanta nahi", "completion": "unauthorized"}
+{"prompt": "kisi ne chupke se mera account use kiya hai", "completion": "unauthorized"}
+{"prompt": "shopping ka debit hai maine kuch mangaya hi nahi", "completion": "unauthorized"}
+{"prompt": "mai ghar pe tha atm se cash kisne nikala", "completion": "unauthorized"}
+{"prompt": "payment kisne kara mere phone se maine nahi", "completion": "unauthorized"}
+{"prompt": "ye dono cutting meri taraf se nahi hui", "completion": "unauthorized"}
+{"prompt": "meri ijazat ke bina paise bhej diye", "completion": "unauthorized"}
+{"prompt": "iss shop se toh maine kabhi kuch liya hi nahi", "completion": "unauthorized"}
+{"prompt": "dono transaction kisi aur ke hai mere nhi", "completion": "unauthorized"}
