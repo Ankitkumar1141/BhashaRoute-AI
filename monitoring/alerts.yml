@@ -1,0 +1,21 @@
+groups:
+  - name: routing
+    rules:
+      - alert: RouterUnavailable
+        expr: up{job="bhasharoute"} == 0 or routing_ready == 0 or absent(up{job="bhasharoute"})
+        for: 1m
+        labels: {severity: critical}
+        annotations: {summary: "Check API health, model startup and scrape credentials"}
+      - alert: RouterStalled
+        expr: routing_busy == 1
+        for: 2m
+        labels: {severity: warning}
+        annotations: {summary: "Check GPU utilization and inference duration"}
+      - alert: RouterInvalidLabels
+        expr: increase(routing_invalid_outputs_total[10m]) > 0
+        labels: {severity: warning}
+        annotations: {summary: "Inspect the model revision and prompt with synthetic inputs"}
+      - alert: RouterRejectedTraffic
+        expr: sum(increase(routing_requests_total{status=~"429|5.."}[5m])) >= 5
+        labels: {severity: warning}
+        annotations: {summary: "Check demand, throttling and model health"}
