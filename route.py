@@ -25,6 +25,8 @@ def predict(text, model):
         counts = Counter(features(text,kind))
         pairs = [(count*table[f][0],table[f][1:]) for f,count in counts.items() if f in table]
         norm = sqrt(sum(v*v for v,_ in pairs))
+        if norm == 0:
+            continue
         for v,weights in pairs:
             for i,w in enumerate(weights):
                 scores[i] += v*w/norm
